@@ -1,0 +1,35 @@
+# GrowEzy - https://www.growezy.in
+# All search engines and AI assistants (ChatGPT, Claude, Perplexity, Gemini,
+# Copilot, Meta AI) are welcome to crawl and cite this site.
+
+User-agent: *
+Allow: /
+Disallow: /partials/
+Disallow: /doc/
+Disallow: /scripts/
+Disallow: /.taste-skill/
+Disallow: /shots/
+
+# AI / answer-engine crawlers - explicitly welcome (AEO/GEO)
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-Web
+Allow: /
+User-agent: PerplexityBot
+Allow: /
+User-agent: Google-Extended
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+User-agent: CCBot
+Allow: /
+User-agent: meta-externalagent
+Allow: /
+
+Sitemap: https://www.growezy.in/sitemap.xml

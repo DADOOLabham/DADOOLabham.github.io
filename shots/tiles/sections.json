@@ -1,0 +1,340 @@
+{
+ "url": "http://127.0.0.1:5300/index.html",
+ "views": {
+  "mobile": {
+   "width": 390,
+   "height": 844,
+   "navH": 56,
+   "scrollHeight": 19616,
+   "screens": 23.24,
+   "sections": [
+    {
+     "n": 1,
+     "tag": "section",
+     "id": "",
+     "cls": "hero hero--centred is-still is-entered",
+     "top": 0,
+     "h": 929,
+     "hScreens": 1.1,
+     "offGrid": 85,
+     "tiles": [
+      {
+       "file": "mobile-sec-01-a.jpg",
+       "scrollY": 0
+      },
+      {
+       "file": "mobile-sec-01-b.jpg",
+       "scrollY": 85
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "tag": "section",
+     "id": "platform",
+     "cls": "section",
+     "top": 929,
+     "h": 1191,
+     "hScreens": 1.41,
+     "offGrid": 347,
+     "tiles": [
+      {
+       "file": "mobile-sec-02-a.jpg",
+       "scrollY": 929
+      },
+      {
+       "file": "mobile-sec-02-b.jpg",
+       "scrollY": 1276
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "tag": "section",
+     "id": "renewals",
+     "cls": "section",
+     "top": 2120,
+     "h": 846,
+     "hScreens": 1,
+     "offGrid": 2,
+     "tiles": [
+      {
+       "file": "mobile-sec-03-a.jpg",
+       "scrollY": 2120
+      }
+     ]
+    },
+    {
+     "n": 4,
+     "tag": "section",
+     "id": "ai",
+     "cls": "section",
+     "top": 2966,
+     "h": 1038,
+     "hScreens": 1.23,
+     "offGrid": 194,
+     "tiles": [
+      {
+       "file": "mobile-sec-04-a.jpg",
+       "scrollY": 2966
+      },
+      {
+       "file": "mobile-sec-04-b.jpg",
+       "scrollY": 3160
+      }
+     ]
+    },
+    {
+     "n": 5,
+     "tag": "section",
+     "id": "pipeline",
+     "cls": "section",
+     "top": 4004,
+     "h": 871,
+     "hScreens": 1.03,
+     "offGrid": 27,
+     "tiles": [
+      {
+       "file": "mobile-sec-05-a.jpg",
+       "scrollY": 4004
+      },
+      {
+       "file": "mobile-sec-05-b.jpg",
+       "scrollY": 4031
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "tag": "section",
+     "id": "whatsapp",
+     "cls": "section",
+     "top": 4875,
+     "h": 879,
+     "hScreens": 1.04,
+     "offGrid": 35,
+     "tiles": [
+      {
+       "file": "mobile-sec-06-a.jpg",
+       "scrollY": 4875
+      },
+      {
+       "file": "mobile-sec-06-b.jpg",
+       "scrollY": 4910
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "tag": "section",
+     "id": "campaigns",
+     "cls": "section",
+     "top": 5754,
+     "h": 1126,
+     "hScreens": 1.33,
+     "offGrid": 282,
+     "tiles": [
+      {
+       "file": "mobile-sec-07-a.jpg",
+       "scrollY": 5754
+      },
+      {
+       "file": "mobile-sec-07-b.jpg",
+       "scrollY": 6036
+      }
+     ]
+    },
+    {
+     "n": 8,
+     "tag": "section",
+     "id": "statement",
+     "cls": "section ground-inverse",
+     "top": 6880,
+     "h": 858,
+     "hScreens": 1.02,
+     "offGrid": 14,
+     "tiles": [
+      {
+       "file": "mobile-sec-08-a.jpg",
+       "scrollY": 6880
+      },
+      {
+       "file": "mobile-sec-08-b.jpg",
+       "scrollY": 6894
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "tag": "section",
+     "id": "numbers",
+     "cls": "section",
+     "top": 7738,
+     "h": 911,
+     "hScreens": 1.08,
+     "offGrid": 67,
+     "tiles": [
+      {
+       "file": "mobile-sec-09-a.jpg",
+       "scrollY": 7738
+      },
+      {
+       "file": "mobile-sec-09-b.jpg",
+       "scrollY": 7805
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "tag": "section",
+     "id": "advisors",
+     "cls": "section",
+     "top": 8650,
+     "h": 972,
+     "hScreens": 1.15,
+     "offGrid": 128,
+     "tiles": [
+      {
+       "file": "mobile-sec-10-a.jpg",
+       "scrollY": 8650
+      },
+      {
+       "file": "mobile-sec-10-b.jpg",
+       "scrollY": 8778
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "tag": "section",
+     "id": "help",
+     "cls": "section",
+     "top": 9622,
+     "h": 1475,
+     "hScreens": 1.75,
+     "offGrid": 631,
+     "tiles": [
+      {
+       "file": "mobile-sec-11-a.jpg",
+       "scrollY": 9622
+      },
+      {
+       "file": "mobile-sec-11-b.jpg",
+       "scrollY": 10253
+      }
+     ]
+    },
+    {
+     "n": 12,
+     "tag": "section",
+     "id": "setup",
+     "cls": "section ground-surface mo-lc is-done",
+     "top": 11097,
+     "h": 1644,
+     "hScreens": 1.95,
+     "offGrid": 800,
+     "tiles": [
+      {
+       "file": "mobile-sec-12-a.jpg",
+       "scrollY": 11097
+      },
+      {
+       "file": "mobile-sec-12-b.jpg",
+       "scrollY": 11897
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "tag": "section",
+     "id": "pricing",
+     "cls": "section",
+     "top": 12741,
+     "h": 2035,
+     "hScreens": 2.41,
+     "offGrid": 347,
+     "tiles": [
+      {
+       "file": "mobile-sec-13-a.jpg",
+       "scrollY": 12741
+      },
+      {
+       "file": "mobile-sec-13-b.jpg",
+       "scrollY": 13585
+      },
+      {
+       "file": "mobile-sec-13-c.jpg",
+       "scrollY": 13932
+      }
+     ]
+    },
+    {
+     "n": 14,
+     "tag": "section",
+     "id": "faq",
+     "cls": "section",
+     "top": 14776,
+     "h": 1139,
+     "hScreens": 1.35,
+     "offGrid": 295,
+     "tiles": [
+      {
+       "file": "mobile-sec-14-a.jpg",
+       "scrollY": 14776
+      },
+      {
+       "file": "mobile-sec-14-b.jpg",
+       "scrollY": 15071
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "tag": "section",
+     "id": "contact",
+     "cls": "section",
+     "top": 15916,
+     "h": 1570,
+     "hScreens": 1.86,
+     "offGrid": 726,
+     "tiles": [
+      {
+       "file": "mobile-sec-15-a.jpg",
+       "scrollY": 15916
+      },
+      {
+       "file": "mobile-sec-15-b.jpg",
+       "scrollY": 16642
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "tag": "footer",
+     "id": "footer",
+     "cls": "footer closing",
+     "top": 17485,
+     "h": 2131,
+     "hScreens": 2.52,
+     "offGrid": 443,
+     "tiles": [
+      {
+       "file": "mobile-sec-16-a.jpg",
+       "scrollY": 17485
+      },
+      {
+       "file": "mobile-sec-16-b.jpg",
+       "scrollY": 18329
+      },
+      {
+       "file": "mobile-sec-16-c.jpg",
+       "scrollY": 18772
+      }
+     ]
+    }
+   ],
+   "consoleErrors": []
+  }
+ },
+ "at": "2026-11-10T11:26:11.441Z"
+}

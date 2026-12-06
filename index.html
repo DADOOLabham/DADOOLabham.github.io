@@ -1,0 +1,1169 @@
+<!doctype html>
+<html lang="en" data-type="software" data-radius="soft" data-ground="sage" data-buttons="arrow" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GrowEzy: AI growth platform for insurance advisors in India</title>
+<meta name="description" content="GrowEzy is software for insurance advisors and brokers in India. It keeps the book in one place. GrowEzy does not sell insurance. Plans from ₹899 a month. Grow Lite includes a 30-day trial with 100 AI uploads.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GrowEzy: AI growth platform for insurance advisors in India">
+<meta property="og:description" content="Every policy, renewal and commission in one place, with reminders your customers actually read.">
+<meta property="og:site_name" content="GrowEzy">
+<meta property="og:locale" content="en_IN">
+<meta property="og:url" content="https://www.growezy.in/">
+<meta property="og:image" content="https://www.growezy.in/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GrowEzy - AI growth platform and insurance CRM for advisors in India">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="GrowEzy: AI growth platform for insurance advisors in India">
+<meta name="twitter:description" content="Every policy, renewal and commission in one place, with reminders your customers actually read.">
+<meta name="twitter:image" content="https://www.growezy.in/share.jpg">
+<link rel="icon" href="images/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="images/favicon-192.png">
+<meta name="theme-color" content="#f6f7f2">
+<link rel="canonical" href="https://www.growezy.in/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="site-kind" content="software">
+<meta name="page-type" content="software">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,400..600&family=Geist+Mono:wght@400..500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500&text=%E2%82%B9&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #f6f7f2; --p-surface: #eceee4; --p-ink: #0b1a33; --p-muted: #5a6677;
+  --p-accent: #9ab133; --p-accent-ink: #111111; --p-action: #9ab133; --p-action-ink: #111111;
+  --p-inv-bg: #0b1a33; --p-inv-surface: #18273f; --p-inv-ink: #f6f7f2; --p-inv-muted: #939ca5;
+  --p-inv-accent: #9ab133; --p-inv-accent-ink: #111111; --p-inv-action: #9ab133; --p-inv-action-ink: #111111;
+  --font-display: "Mona Sans", "Hind", system-ui, sans-serif;
+  --font-text: "Mona Sans", "Hind", system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 500;
+  --display-tracking: -0.03em;
+  --display-tracking-xl: -0.04em;
+  --display-stretch: 104%;
+  --ly-scale: 0.96;
+}
+</style>
+<link rel="stylesheet" href="assets/ui/base.css">
+<link rel="stylesheet" href="assets/diagrams/diagram.css">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/app-mock.css?v=12">
+<link rel="stylesheet" href="css/wa-phone.css?v=12">
+<link rel="stylesheet" href="css/site.css?v=18">
+<link rel="stylesheet" href="css/premium.css?v=13">
+<link rel="stylesheet" href="css/sections.css?v=13">
+<link rel="stylesheet" href="css/hero.css?v=11">
+<link rel="stylesheet" href="css/highlights.css?v=6">
+<link rel="stylesheet" href="css/demo-book.css?v=14">
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/line-carries-colour/moment.js">
+<link rel="modulepreload" href="assets/moments/liquid-type/moment.js">
+<style>
+  /* the logo: the client's own file */
+  .nav__logo img { display: block; height: 22px; width: auto; }
+  .footer .nav__logo img { height: 26px; }
+
+  /* hero window (layout/hero-centred.html, drawn light on the page's ground) */
+  .d-win { background: #fff; color: #0b1a33; border-radius: 12px; overflow: hidden; font: 400 14px/1.4 var(--font-text); box-shadow: 0 0 0 1px rgb(11 26 51 / .08), 0 30px 70px -30px rgb(11 26 51 / .45); }
+  .d-win__bar { display: flex; align-items: center; gap: 10px; height: 40px; padding: 0 14px; border-bottom: 1px solid rgb(11 26 51 / .08); font-size: 13px; color: #5a6677; }
+  .d-win__bar b { color: #0b1a33; font-weight: 500; } .d-win__bar .sp { flex: 1; }
+  .d-win__dots { display: flex; gap: 6px; } .d-win__dots i { width: 10px; height: 10px; border-radius: 50%; background: #dcdfe2; }
+  .d-win__body { display: grid; grid-template-columns: 250px 1fr; min-height: 420px; }
+  .inbox { border-right: 1px solid rgb(11 26 51 / .08); padding: 10px; display: grid; align-content: start; gap: 2px; }
+  .inbox .q { height: 34px; margin-bottom: 6px; border-radius: 9px; background: #f2f3ef; display: flex; align-items: center; padding: 0 10px; color: #5a6677; font-size: 13px; }
+  .inbox .t { display: grid; grid-template-columns: 30px 1fr auto; gap: 1px 10px; padding: 9px 8px; border-radius: 9px; font-size: 13px; }
+  .inbox .t.is-on { background: #f2f3ef; }
+  .inbox .t i { grid-row: 1 / span 2; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; font: 600 13px/1 var(--font-text); font-style: normal; color: #0b1a33; }
+  .inbox .t b { font-weight: 500; } .inbox .t time { color: #5a6677; font-size: 13px; }
+  .inbox .t span { grid-column: 2 / -1; color: #5a6677; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .convo { display: grid; min-width: 0; align-content: start; }
+  .d-chat { display: grid; gap: 8px; align-content: start; padding: 14px 18px; font-size: 14px; }
+  .d-msg { max-width: 78%; padding: 10px 14px; border-radius: 16px; line-height: 1.45; }
+  .d-msg--me { justify-self: end; background: #0b1a33; color: #fff; border-bottom-right-radius: 6px; }
+  .d-msg--bot { max-width: 86%; background: #f2f3ef; color: #0b1a33; border-bottom-left-radius: 6px; }
+  .d-msg small { display: block; margin-top: 4px; font-size: 13px; opacity: .7; }
+  .d-msg--me small { display: none; }
+  .d-msg--bot small { display: inline; margin: 0 0 0 8px; white-space: nowrap; }
+  .d-tool { display: flex; align-items: center; gap: 8px; font-size: 13px; color: #5a6677; }
+  .d-tool::before { content: ""; width: 14px; height: 14px; border-radius: 50%; border: 2px solid currentColor; border-right-color: transparent; }
+  .acts { display: flex; gap: 8px; } .acts span { height: 30px; padding: 0 12px; border-radius: var(--r-btn, 8px); display: inline-flex; align-items: center; font-size: 13px; font-weight: 500; background: #9ab133; color: #111; }
+  .acts span + span { background: transparent; color: #0b1a33; box-shadow: inset 0 0 0 1px rgb(11 26 51 / .2); }
+  @media (max-width: 639px) { .d-win__body { grid-template-columns: 1fr; } .inbox { display: none; } .d-chat { font-size: 13px; padding: 12px 14px; } .d-win__bar .sp ~ span { display: none; } .d-msg--bot small, .d-tool { display: none; } }
+
+  /* app frame (sections-library.md, app-frame) */
+  .app.ui { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); margin-top: var(--s-7); background: var(--u-bg); border: 1px solid var(--u-border); border-radius: var(--u-r); box-shadow: var(--u-shadow); }
+  .app > .app__pane { position: relative; min-width: 0; min-height: 0; overflow: hidden; }
+  .app > .app__pane + .app__pane { border-left: 1px solid var(--u-line); }
+  .app > .app__pane > .ui-panel { width: 100%; border: 0; border-radius: 0; box-shadow: none; }
+  .app > .app__pane::after { content: ""; position: absolute; inset: auto 0 0 0; height: 64px; background: linear-gradient(transparent, var(--u-bg)); pointer-events: none; }
+  @media (min-width: 1024px) and (max-width: 1279px) { .app.ui { grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); } }
+  @media (max-width: 1023px) {
+    .app.ui { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); }
+    .app > .app__pane--list { max-height: 252px; }
+    .app > .app__pane--list::after { display: none; }
+    .app .ui-win__side { display: none; }
+    .app .ui-win__body { grid-template-columns: minmax(0, 1fr); }
+    .app > .app__pane + .app__pane { border-left: 0; border-top: 1px solid var(--u-line); }
+  }
+  @media (max-width: 639px) {
+    .app.ui { grid-template-rows: minmax(0, 1fr); }
+    .app > .app__pane--list { display: none; }
+    .app > .app__pane + .app__pane { border-top: 0; }
+  }
+
+
+  /* who it is for: three photograph tiles */
+  #advisors .tile__media { --tile-ratio: 5 / 4; }
+  #advisors .tile p { color: var(--ink); max-width: 38ch; }
+  #advisors .tile .t-label { color: var(--muted); }
+  @media (min-width: 640px) and (max-width: 1023px) { #advisors { --h: 2; } }
+  @media (max-width: 639px) { #advisors .tile__media { --tile-ratio: 16 / 10; } }
+
+  /* assistant: the photograph is the frame, the chat over its calm side */
+  #assistant .frame--split { --ratio: 80%; }
+  #assistant .frame__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 30% 40%; }
+
+  /* pricing */
+  .section-head--row > .bill, .bill { display: inline-flex; align-self: end; gap: 4px; padding: 4px; border-radius: 999px; background: var(--surface); margin-top: var(--s-5); }
+  .bill button { height: 40px; padding: 0 var(--s-5); border: 0; border-radius: 999px; background: transparent; font: 500 var(--t-small)/1 var(--font-text); color: var(--ink); cursor: pointer; transition: background .25s, color .25s; }
+  .bill button[aria-selected="true"] { background: var(--ink); color: var(--bg); }
+  .bill .save { margin-left: 6px; color: #5b6d12; }
+  .bill button[aria-selected="true"] .save { color: #c9dc6c; }
+  .price .t-stat { font-variant-numeric: tabular-nums; transition: opacity .2s; }
+  .price.is-swapping .t-stat, .plan-note.is-swapping, .price small.is-swapping, .price__was.is-swapping { opacity: 0; }
+  .price small, .price__was { transition: opacity .2s; }
+  .plan-note { transition: opacity .2s; }
+  .price small { color: var(--muted); font-size: var(--t-small); }
+  .plan-note { color: var(--muted); font-size: var(--t-small); min-height: 1.4em; }
+  .card--plan .checks li b { font-weight: 500; }
+  .plan-head { display: flex; align-items: center; gap: var(--s-3); }
+  .plan-ent { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--s-3) var(--s-6); margin-top: var(--s-6); padding-top: var(--s-5); border-top: 1px solid var(--line); }
+  .plan-ent p { margin: 0; }
+  .addons { margin-top: var(--s-4); color: var(--muted); font-size: var(--t-small); }
+
+  /* reveal on scroll, once (asked for by the client); nothing hides without script or under reduced motion */
+  @media (prefers-reduced-motion: no-preference) {
+    html.rv-on [data-reveal] > * { opacity: 0; transform: translateY(18px); transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); transition-delay: calc(var(--i, 0) * 90ms); }
+    html.rv-on [data-reveal].is-in > * { opacity: 1; transform: none; }
+  }
+
+  #features .panel { --p-h: 336px; }
+  #features .ui-check.is-done .ui-check__label { color: var(--u-ink, #0b1a33); }
+  #features .ui-check.is-done .ui-check__label::after { transform: scaleX(0); }
+  #setup .panel { --p-h: 336px; }
+  .plan-msg img { display: inline-block; vertical-align: -4px; margin-left: 6px; }
+  @media (min-width: 1024px) and (max-width: 1279px) { #features .panel { --p-h: 260px; } }
+  @media (min-width: 640px) and (max-width: 1279px) { #setup, #pricing { --h: 2; } }
+  @media (min-width: 640px) and (max-width: 1023px) { #statement .mo-lt__type { font-size: clamp(34px, 6vw, 48px); } }
+  @media (max-width: 639px) { #features .panel { --p-h: 190px; } #setup .panel { --p-h: 260px; } }
+  :focus-visible { outline-color: var(--ink); }
+  @media (max-width: 399px) { .nav__logo img { height: 18px; } }
+  @media (max-width: 359px) { .nav__bar .nav__actions .btn { display: none; } }
+</style>
+<script src="js/config/app-url.js?v=2"></script>
+<link rel="stylesheet" href="css/chatbot.css?v=2">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.growezy.in/#organization",
+      "name": "GrowEzy",
+      "url": "https://www.growezy.in/",
+      "logo": "https://www.growezy.in/images/favicon-192.png",
+      "description": "GrowEzy is an AI-powered growth platform and insurance CRM for insurance agents and brokers in India.",
+      "email": "support@growezy.in",
+      "telephone": "+91-87790-04488",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Andheri East, Mumbai",
+        "addressRegion": "Maharashtra",
+        "addressCountry": "IN"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-87790-04488",
+        "email": "support@growezy.in",
+        "contactType": "customer support",
+        "areaServed": "IN",
+        "availableLanguage": [
+          "en",
+          "hi"
+        ]
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/groezy/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.growezy.in/#website",
+      "url": "https://www.growezy.in/",
+      "name": "GrowEzy",
+      "inLanguage": "en-IN",
+      "publisher": {
+        "@id": "https://www.growezy.in/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.growezy.in/#software",
+      "name": "GrowEzy",
+      "url": "https://www.growezy.in/",
+      "inLanguage": "en-IN",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": "AI-powered insurance CRM for agents and brokers in India. Keeps customers, policies, renewals, leads, quotes, claims and commissions in one place, reads policy PDFs with AI, and sends WhatsApp, SMS and email reminders.",
+      "publisher": {
+        "@id": "https://www.growezy.in/#organization"
+      },
+      "featureList": [
+        "AI policy PDF reading",
+        "Renewal tracking and reconciliation",
+        "WhatsApp, SMS and email reminders and campaigns",
+        "Lead, quote and claim tracking",
+        "Real-time commission tracking",
+        "Customer and policy book",
+        "Team logins with role-based access",
+        "Analytics and reports (Excel export)",
+        "Task and reminder management",
+        "AI support assistant"
+      ],
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Grow Lite",
+          "price": "899",
+          "priceCurrency": "INR",
+          "url": "https://www.growezy.in/#pricing",
+          "category": "monthly subscription"
+        },
+        {
+          "@type": "Offer",
+          "name": "Grow Plus",
+          "price": "1899",
+          "priceCurrency": "INR",
+          "url": "https://www.growezy.in/#pricing",
+          "category": "monthly subscription"
+        },
+        {
+          "@type": "Offer",
+          "name": "Grow Pro",
+          "price": "2499",
+          "priceCurrency": "INR",
+          "url": "https://www.growezy.in/#pricing",
+          "category": "monthly subscription"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.growezy.in/#faq",
+      "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is GrowEzy?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "GrowEzy keeps your customers, policies, renewals, leads, quotes, claims and commission in one place, and sends reminders on WhatsApp, SMS and email. It is built for insurance advisors and brokers in India."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who is GrowEzy for?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Advisors and POSPs who work alone, small teams, and brokers, IMFs and corporate agents with a larger book."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need technical skills?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. If you already use WhatsApp and Excel, you can use GrowEzy. Support AI inside the app walks you through a task when you are stuck."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I bring the book I already have in Excel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Import customers from Excel, upload policy PDFs, or add people by hand. On Grow Plus and Grow Pro we help with large lists."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I use GrowEzy on my phone?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. It opens in the browser on a phone, tablet or computer. There is no separate app to install."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How is GrowEzy different from Excel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "In Excel you have to remember renewal dates, documents and follow-ups yourself. GrowEzy keeps those together, reads a policy PDF into a record, and on Grow Plus and Grow Pro works out the commission."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who owns my customer data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You do. The customers, policies and documents you add stay yours. GrowEzy uses them only to run the features you turn on, to support your workspace, and where the law requires it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will GrowEzy sell my data or contact my customers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. We do not sell or rent your customer list, and we do not use it to market GrowEzy or to sell anything to your customers. A message goes out only when you or someone on your team sends it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does GrowEzy sell insurance?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. GrowEzy is software for advisors and brokers. It does not sell policies, give insurance advice, or decide a claim."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can another advisor see my book?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Each agency has its own workspace. Only the people you add can sign in, and only to what their role allows."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I limit what my staff see?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. On Grow Plus and Grow Pro you choose what each person can see or change, and you can set monthly targets. Grow Lite is a single login."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I take my data if I leave?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Export what you need while the workspace is active, or email support before you close it. After closure, what is kept follows our Privacy Policy and any legal requirement, such as invoices."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do renewal reminders work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Pick customers due in 7, 30 or 60 days, choose WhatsApp, SMS or email, and let the reminder repeat. You can also send a renewal notice after you upload it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does GrowEzy track commission?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, on Grow Plus and Grow Pro. Set your rates, upload the insurer statement, and see what you should have received against what you got."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does the AI do with a policy PDF?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It reads the PDF and fills in the customer, vehicle, cover and premium. You check it and save, and you can undo an upload. The AI does not decide a renewal, a claim, or what you tell the customer."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does it cover leads, quotes and claims?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Follow a lead until it becomes a customer, a quote until it is accepted, and a claim until it closes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What reports can I download?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Business, products, insurers, renewals, leads, quotes and commission. Each report downloads as Excel."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I work with more than one insurer?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Add every insurer you work with and keep the whole book in one place."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much does GrowEzy cost?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Grow Lite is ₹899 a month, Grow Plus ₹1,899 and Grow Pro ₹2,499. Prices exclude GST, which is added at checkout. Paid yearly, they work out to ₹708, ₹1,458 and ₹1,875 a month, also before GST."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are there any hidden charges?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The price on the plan is the subscription. GST is extra. WhatsApp messages are charged at Meta’s rates, and setup of the number is included. SMS and AI uploads above your plan are charged at the rates shown here. There is no fee just to create the account."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What does the free trial include?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "30 days free trail the starter plan, with 100 AI uploads. There is no free trial on any of the plans. When the 30 days end, choose a paid plan to keep the same workspace. Your data stays there."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I change my plan later?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can upgrade in the middle of a plan. A downgrade cannot be done until the current period ends. An extra login is ₹250 a month, and 100 extra AI uploads cost ₹100, both before GST."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I cancel?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Cancel before the next billing date and you keep the plan until the period you have already paid for ends. Yearly plans include a one-month free-look from the day you subscribe. After that, paid fees are generally not refunded. See the refund policy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I upgrade or downgrade during a plan?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You can upgrade in the middle of your current plan. A downgrade cannot be done in the middle. It starts from the next billing period."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which plans include WhatsApp?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Grow Plus and Grow Pro. We set up the WhatsApp Business number, and your team shares one inbox. Customer replies come into that inbox."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who pays for WhatsApp messages?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "You do, at Meta’s rates. Setting up the number and help managing it are included in the plan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How many SMS and emails are included?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Email reminders are unlimited on every plan. SMS is 4,800 a year on Grow Plus and 12,000 on Grow Pro. Grow Lite sends reminders by email."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I send messages later, not only now?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Send a campaign now, schedule it, or repeat it every day, week or month, and see what was sent, delivered or failed. That covers renewal reminders, quotes, policy copies and greetings."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What can I send?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Renewal reminders, quotes, policy copies, claims updates, and greetings for birthdays, anniversaries and festivals."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can the whole team reply from one number?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, on Grow Plus and Grow Pro. The people you allow can see and reply from the same WhatsApp inbox."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can someone help me move my book across?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. On Grow Plus and Grow Pro we help you import, connect WhatsApp and send the first renewal campaign."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I get help?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ask Support AI inside GrowEzy, raise a ticket from the chat, email support@growezy.in."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I book a demo?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Click on Book a demo button and fix your seat within the given day and timeslot."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I start?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Click Start free trial and create your workspace at app.growezy.in. No card is needed to begin."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if I get stuck?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Support AI inside GrowEzy walks you through the task. If you still want a person, email support@growezy.in."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are your support hours?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The team answers on business days. Support AI inside GrowEzy answers any time."
+            }
+          }
+        ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="gx-ring-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c5d456"/><stop offset="1" stop-color="#8fa02d"/></linearGradient></defs><symbol id="fi-home" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></symbol><symbol id="fi-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol><symbol id="fi-refresh" viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10"/><polyline points="1 20 1 14 7 14"/><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></symbol><symbol id="fi-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol><symbol id="fi-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></symbol><symbol id="fi-checksq" viewBox="0 0 24 24"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></symbol><symbol id="fi-rupee" viewBox="0 0 24 24"><path d="M6 3h12M6 8h12M6 3h4a5 5 0 0 1 0 10H6l9 8"/></symbol><symbol id="fi-clip" viewBox="0 0 24 24"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/></symbol><symbol id="fi-pie" viewBox="0 0 24 24"><path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/></symbol><symbol id="fi-trend" viewBox="0 0 24 24"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></symbol><symbol id="fi-msg" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></symbol><symbol id="fi-bell" viewBox="0 0 24 24"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></symbol><symbol id="fi-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></symbol><symbol id="fi-okc" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></symbol><symbol id="fi-xc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></symbol><symbol id="fi-eye" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></symbol><symbol id="fi-edit" viewBox="0 0 24 24"><path d="M17 3a2.83 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/></symbol><symbol id="fi-check" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></symbol><symbol id="fi-alert" viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></symbol><symbol id="fi-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></symbol><symbol id="fi-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></symbol><symbol id="fi-send" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></symbol><symbol id="fi-head" viewBox="0 0 24 24"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></symbol><symbol id="fi-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></symbol><symbol id="fi-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></symbol><symbol id="fi-chev" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></symbol><symbol id="fi-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol><symbol id="fi-zap" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></symbol><symbol id="fi-layers" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></symbol><symbol id="fi-bot" viewBox="0 0 24 24"><path d="M12 8V4H8"/><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M2 14h2M20 14h2M15 13v2M9 13v2"/></symbol><symbol id="fi-user" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol><symbol id="fi-cross" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="22" y1="12" x2="18" y2="12"/><line x1="6" y1="12" x2="2" y2="12"/><line x1="12" y1="6" x2="12" y2="2"/><line x1="12" y1="22" x2="12" y2="18"/></symbol><symbol id="fi-excel" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 8l8 8M16 8l-8 8"/></symbol><symbol id="fi-pen" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></symbol></svg>
+<!-- type: software (an AI growth platform for insurance advisors and brokers in India)
+     deal: hero split (re-dealt from centred at the client's request: words left, the advisor photograph with live product cards right, after the original site's hero),
+           nav nav-centre (dealt nav-cards; re-dealt: no product photographs for its cards), close close-photo (the client asked for photographs),
+           footer footer-columns, rhythm surface-pairs, buttons arrow, mark: the client's own logo,
+           palette: the client's own colours through start.mjs brand (navy ink and lime from the GrowEzy logo), type mona, lit ground sage
+     pictures: photographs generated for GrowEzy with gpt-image (Azure), one look; card ground painterly-landscape (#features)
+     moments: liquid-type (#statement), line-carries-colour (#setup); reveal-on-scroll and count-ups added at the client's request -->
+
+<header class="nav nav--centre">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top" aria-label="GrowEzy home"><img src="images/growezy-logo.png" alt="GrowEzy" width="480" height="87"></a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="#top">Home</a></div>
+      <div class="nav__item"><a class="nav__link" href="#platform">Features</a></div>
+      <div class="nav__item"><a class="nav__link" href="#pricing">Pricing</a></div>
+      <div class="nav__item"><a class="nav__link" href="#faq">FAQ</a></div>
+      <div class="nav__item"><a class="nav__link" href="#contact">Contact Us</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="nav__link" href="https://app.growezy.in/login">Sign in</a>
+      <a class="btn btn--primary" href="https://app.growezy.in/signup">Start free trial</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--gx" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text hg">
+      <div class="hg__text">
+        <!-- Hero pricing pill commented out on request. Uncomment to restore.
+        <a class="pill" href="#pricing"><span>New plans from ₹899 a month</span><span class="muted">See pricing</span></a>
+        -->
+        <h1 id="hero-h">AI-Powered Business Growth Platform for <span class="hg__hl"><span class="hg__u">Insurance Professionals<svg class="hg__scribble" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"><path d="M3 8 C 25 3, 75 3, 97 8"/><path d="M6 9.5 C 30 5.5, 70 5.5, 94 9.5"/></svg></span></span></h1>
+        <p class="hero__lead">GrowEzy is software for insurance advisors and brokers. We do not sell policies, give advice, or decide a claim. You do. Start a free trial and look around — the screens show how the book fits the way you already work.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="https://app.growezy.in/signup">Start free trial<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#book-demo" data-demo-open>Book a demo</a></div>
+        <!-- Hero trust badges commented out on request. Uncomment to restore.
+        <ul class="hero-trust" aria-label="Why advisors trust GrowEzy">
+          <li><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-lock"/></svg><a href="legal/privacy-policy.html">How we handle your data</a></li><li><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-okc"/></svg>No markup on messaging</li>
+          <li class="hero-trust__meta"><img src="images/meta-tech-provider.png" alt="Meta Tech Provider" width="266" height="148"></li>
+        </ul>
+        -->
+      </div>
+
+      <div class="hg__art" role="img" aria-label="An insurance advisor with her GrowEzy renewals, commission, AI policy reading and a WhatsApp renewal reminder around her">
+        <div class="hg__stage">
+          <img class="hg__photo" src="images/hero-advisor.jpg" srcset="images/hero-advisor-800.jpg 800w, images/hero-advisor.jpg 1024w" sizes="(min-width: 1024px) 46vw, 92vw" alt="" fetchpriority="high" width="1024" height="1536">
+        </div>
+        <svg class="hg__links" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M26 40 C 26 52, 36 60, 45 63"/><path d="M68 56 C 62 58, 58 61, 55 64"/></svg>
+
+        <div class="hg-card hg-card--ren" aria-hidden="true" style="--d:0">
+          <div class="hg-card__h"><span class="hg-ic"><svg class="fi" viewBox="0 0 24 24"><use href="#fi-refresh"/></svg></span><b>Renewals due</b><span class="hg-card__tag">This week</span></div>
+          <div class="hg-row"><i style="--c:#f59e0b">RK</i><span><b>Rajesh K.</b><small>Motor · 28 Nov</small></span><em class="is-ok">Reminded</em></div>
+          <div class="hg-row"><i style="--c:#10b981">PS</i><span><b>Priya S.</b><small>Health · 2 Dec</small></span><em>Due</em></div>
+          <div class="hg-row"><i style="--c:#8b5cf6">AM</i><span><b>Amit M.</b><small>SME · 5 Dec</small></span><em>Due</em></div>
+        </div>
+
+        <div class="hg-card hg-card--ai" aria-hidden="true" style="--d:1">
+          <span class="hg-ring"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15"/><circle class="hg-ring__v" cx="18" cy="18" r="15"/></svg><svg class="fi" viewBox="0 0 24 24"><use href="#fi-zap"/></svg></span>
+          <span><b>3 policy PDFs read</b><small>Added to Anil Deshmukh</small></span>
+        </div>
+
+        <div class="hg-card hg-card--com" aria-hidden="true" style="--d:2">
+          <span class="hg-card__l">Commission · November</span>
+          <b class="hg-card__v">₹18,400</b>
+          <span class="hg-up"><svg class="fi" viewBox="0 0 24 24"><use href="#fi-trend"/></svg>12% on October</span>
+          <svg class="hg-spark" viewBox="0 0 120 36" preserveAspectRatio="none"><defs><linearGradient id="hg-sp" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A1B633" stop-opacity=".35"/><stop offset="1" stop-color="#A1B633" stop-opacity="0"/></linearGradient></defs><path d="M0 30 C 14 28, 20 20, 32 22 S 52 28, 62 18 S 84 14, 94 10 S 112 4, 120 3 V36 H0Z" fill="url(#hg-sp)"/><path class="hg-spark__ln" d="M0 30 C 14 28, 20 20, 32 22 S 52 28, 62 18 S 84 14, 94 10 S 112 4, 120 3"/></svg>
+        </div>
+
+        <div class="hg-wa" aria-hidden="true" style="--d:3">
+          <div class="hg-wa__h"><img src="assets/icons/whatsapp.svg" alt="" width="16" height="16"><b>WhatsApp</b><span>now</span></div>
+          <p class="hg-msg hg-msg--out">Hi Rajesh, your motor policy renews on 28 Nov. Reply YES and we will renew it for you.<small>10:30 <svg viewBox="0 0 16 10"><path d="M1 5l3 3 6-7M6 8l1 1 7-8"/></svg></small></p>
+          <p class="hg-msg hg-msg--in">YES, please renew 👍<small>10:32</small></p>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section hl-easy" id="easy" aria-label="What you get with GrowEzy">
+    <div class="wrap">
+      <div class="ez" data-reveal>
+        <div class="ez__i ez__i--lead" style="--i:0"><span class="ez__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-rupee"/></svg></span><b>Real time</b><span class="ez__t">Commission calculation</span></div>
+        <div class="ez__i" style="--i:1"><span class="ez__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6.5h10.5a2 2 0 0 1 2 2V15a2 2 0 0 1-2 2H9.2L5 19.5V6.5z"/></svg></span><b>Instant</b><span class="ez__t">Messaging</span></div>
+        <div class="ez__i" style="--i:2"><span class="ez__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.2" height="6.2" rx="1.4"/><rect x="13.8" y="4" width="6.2" height="6.2" rx="1.4"/><rect x="4" y="13.8" width="6.2" height="6.2" rx="1.4"/><rect x="13.8" y="13.8" width="6.2" height="6.2" rx="1.4"/></svg></span><b>Intelligent</b><span class="ez__t">Analytics</span></div>
+        <div class="ez__i" style="--i:3"><span class="ez__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7.5 4.5 12 9 16.5M15 7.5 19.5 12 15 16.5"/></svg></span><b>Easy</b><span class="ez__t">Setup</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Data security section hidden. Verify the certification scope, safeguards and provider locations before restoring any claims.
+  <section class="section ground-inverse sec" id="security" aria-labelledby="security-h">
+    <div class="wrap">
+      <div class="sec__top" data-reveal>
+        <div class="sec__intro">
+          <span class="sec__eyebrow"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-lock"/></svg>Data security</span>
+          <h2 id="security-h">Enterprise-grade security for your customers’ data</h2>
+          <p>Your customer list is your business. GrowEzy protects it the way banks and large insurers expect.</p>
+        </div>
+        <ul class="sec__badges" aria-label="Certifications">
+          <li><span class="sec__seal" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><b>ISO 27001</b><small>Certified</small></li>
+          <li><span class="sec__seal" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><b>SOC 2</b><small>Compliant</small></li>
+          <li><span class="sec__seal" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l8 3v6c0 5-3.4 9.3-8 11-4.6-1.7-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><b>VAPT</b><small>Security tested</small></li>
+          <li class="sec__meta"><img src="images/meta-tech-provider.png" alt="Meta Tech Provider" width="266" height="148" loading="lazy"></li>
+        </ul>
+      </div>
+      <div class="sec__body">
+        <figure class="sec__photo" data-reveal>
+          <img src="images/security-800.jpg" srcset="images/security-800.jpg 800w, images/security.jpg 1536w" sizes="(min-width: 1024px) 45vw, 92vw" alt="An insurance advisor locking the drawer that holds her customers’ policy files" loading="lazy" width="1536" height="1024">
+          <span class="sec__chip" aria-hidden="true"><svg class="fi" viewBox="0 0 24 24"><use href="#fi-lock"/></svg>AES-256 encrypted</span>
+        </figure>
+        <ul class="sec__list" data-reveal>
+          <li style="--i:0"><span class="sec__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-lock"/></svg></span><div><h3>256-bit encryption</h3><p>Data is encrypted in transit with SSL/TLS. PAN and Aadhaar are stored with AES-256 encryption.</p></div></li>
+          <li style="--i:1"><span class="sec__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-home"/></svg></span><div><h3>Stored in India</h3><p>Hosted on Microsoft Azure data centres in India.</p></div></li>
+          <li style="--i:2"><span class="sec__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-users"/></svg></span><div><h3>Only the people you allow</h3><p>OTP sign-in, and each team member sees only what their role permits.</p></div></li>
+          <li style="--i:3"><span class="sec__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-eye"/></svg></span><div><h3>Every change recorded</h3><p>An activity log shows who changed what. Deleted policies can be restored.</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  -->
+
+  <section class="section ground-inverse" id="statement" aria-labelledby="statement-h">
+    <div class="wrap">
+      <div class="gx gx-float" aria-hidden="true"><div class="gx-float__h"><span>November</span><b>86 renewals</b></div><div class="gx-ev" style="--bg:#fef3c7;--bd:#f59e0b;--i:0"><span class="gx-ev__d">18 Nov</span><span class="gx-ev__b"><b>Ramesh Iyer</b><small><i style="background:#A1B633"></i>Motor · MH 02 AB 1234</small></span><span class="gx-ev__r"><em>Pending</em><b>₹14,820</b></span></div><div class="gx-ev" style="--bg:#d1fae5;--bd:#10b981;--i:1"><span class="gx-ev__d">23 Nov</span><span class="gx-ev__b"><b>Anil Deshmukh</b><small><i style="background:#059669"></i>Health · Family floater</small></span><span class="gx-ev__r"><em>Renewed</em><b>₹18,450</b></span></div><div class="gx-ev" style="--bg:#ffedd5;--bd:#ea580c;--i:2"><span class="gx-ev__d">06 Nov</span><span class="gx-ev__b"><b>Sunita Kale</b><small><i style="background:#A1B633"></i>Motor · MH 04 CD 7781</small></span><span class="gx-ev__r"><em>Overdue</em><b>₹9,310</b></span></div><div class="gx-ev" style="--bg:#ede9fe;--bd:#7c3aed;--i:3"><span class="gx-ev__d">28 Nov</span><span class="gx-ev__b"><b>Vikram Joshi</b><small><i style="background:#7c3aed"></i>SME · Shop, fire and burglary</small></span><span class="gx-ev__r"><em>Pending</em><b>₹41,200</b></span></div></div>
+      <div data-moment="liquid-type" class="stack-6">
+        <h2 class="mo-lt__type" id="statement-h">Your renewals, documents and follow-ups. One screen.</h2>
+        <p class="t-lead measure">In Excel, you have to remember everything yourself. GrowEzy keeps the due dates, the policy files and the next follow-up together, so the whole team works from the same book.</p>
+      </div>
+      <dl class="stats" style="margin-top: var(--s-8)" data-reveal>
+        <div><dt class="t-small muted">Renewal dates tracked for you</dt><dd class="t-stat">Renewals</dd></div>
+        <div><dt class="t-small muted">Policy PDFs saved as records</dt><dd class="t-stat">Documents</dd></div>
+        <div><dt class="t-small muted">Every follow-up has a person and a date</dt><dd class="t-stat">Tasks</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section" id="platform" aria-labelledby="platform-h">
+    <div class="wrap">
+      <div class="str">
+        <p class="str__k">Why advisors choose GrowEzy</p>
+        <h2 id="platform-h">Six strengths built into GrowEzy</h2>
+        <div class="str__grid"><article class="str__c"><span class="str__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-file"/></svg></span><h3>AI policy extraction</h3><span class="str__tag">Every plan</span><p>Upload policy PDFs. The fields are filled in for you to check and save.</p></article><article class="str__c str__c--plan"><span class="str__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-rupee"/></svg></span><h3>Live commission</h3><span class="str__tag">Plus and Pro</span><p>Commission updates as policies come in, from the rates you set.</p></article><article class="str__c"><span class="str__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-refresh"/></svg></span><h3>Renewal reconciliation</h3><span class="str__tag">Every plan</span><p>Match insurer notices to the book and see what is due before it lapses.</p></article><article class="str__c str__c--plan"><span class="str__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-users"/></svg></span><h3>Team logins and roles</h3><span class="str__tag">Plus and Pro</span><p>Separate logins, and each person sees only what you allow.</p></article><article class="str__c"><span class="str__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V10M10 19V5M16 19v-6M21 19H3"/></svg></span><h3>Reports</h3><span class="str__tag">Every plan</span><p>Renewals, premium, and the book in one view, ready to download.</p></article><article class="str__c str__c--plan"><span class="str__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-msg"/></svg></span><h3>Customer messages</h3><span class="str__tag">By plan</span><p>Email on every plan. WhatsApp and SMS on Grow Plus and Grow Pro.</p></article></div>
+      </div>
+      <div class="feat">
+        <p class="str__k">Explore every feature</p>
+        <div class="feat__grid"><a class="feat__a" href="#more"><span class="feat__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-users"/></svg></span><span><b>Customers and policies</b><span>The whole book in one place.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="feat__a" href="#renewals"><span class="feat__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-refresh"/></svg></span><span><b>Renewals</b><span>Due, late, and already renewed.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="feat__a" href="#ai"><span class="feat__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-bot"/></svg></span><span><b>AI document reading</b><span>Policy PDFs, notices, and quotes.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="feat__a" href="#pipeline"><span class="feat__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5h6"/><rect x="7" y="3" width="10" height="4" rx="1"/><path d="M8 5H6a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><path d="M9 13l2 2 4-4"/></svg></span><span><b>Claims</b><span>Each claim, with its documents, until it closes.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="feat__a" href="#pipeline"><span class="feat__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-target"/></svg></span><span><b>Leads</b><span>An enquiry until it becomes a customer.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="feat__a" href="#pipeline"><span class="feat__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-file"/></svg></span><span><b>Quotes</b><span>The quotes you share, and which ones sell.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="feat__a" href="#pipeline"><span class="feat__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-cal"/></svg></span><span><b>Tasks and calendar</b><span>Follow-ups, with a person and a date.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="feat__a" href="#campaigns"><span class="feat__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-send"/></svg></span><span><b>Campaigns</b><span>One message to many customers.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="feat__a" href="#whatsapp"><span class="feat__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-msg"/></svg></span><span><b>WhatsApp</b><span>Replies in one inbox. Plus and Pro.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="feat__a" href="#numbers"><span class="feat__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-rupee"/></svg></span><span><b>Commission</b><span>What you should get, and what you got. Plus and Pro.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="feat__a" href="#numbers"><span class="feat__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V10M10 19V5M16 19v-6M21 19H3"/></svg></span><span><b>Reports</b><span>Download the business in Excel.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="feat__a" href="#numbers"><span class="feat__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-users"/></svg></span><span><b>Team and targets</b><span>Logins, roles, and targets. Plus and Pro.</span></span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+        <div class="feat__row"><div class="feat__mini"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.2-2.8 7.8-7 9-4.2-1.2-7-4.8-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg><span><b>Cloud-Based Security</b><span>Secure storage for your agency data</span></span></div><div class="feat__mini"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg><span><b>Works in the browser</b><span>Phone, tablet, or computer.</span></span></div><div class="feat__mini"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-lock"/></svg><span><b>Your workspace</b><span>Only the people you add.</span></span></div><div class="feat__mini"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-bell"/></svg><span><b>Task reminders</b><span>Follow-ups</span></span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="ai" aria-labelledby="ai-h">
+    <div class="wrap">
+      <div class="grid">
+        <div class="span-5 stack-5" data-reveal>
+          <h2 id="ai-h">Built for advisors. Not an insurer.</h2>
+          <p class="t-lead">GrowEzy is the workspace for advisors, POSPs, and brokers. Your customers stay yours. We do not sell policies, and we do not decide a claim.</p>
+          <ul class="checks">
+            <li><span>Customers and policies, in one place</span></li>
+            <li><span>We do not sell or rent your list</span></li>
+            <li><span>You check a detail, then you save it</span></li>
+            <li><span>Motor, health, and business policies</span></li>
+          </ul>
+          <a class="link" href="#renewals">See renewals next</a>
+        </div>
+        <div class="frame frame--photo ai-vis span-6 start-7">
+          <img class="frame__img" src="images/docs-desk-800.jpg" alt="An insurance advisor taking a policy document from a stack beside a laptop" loading="lazy" width="900" height="600">
+          <div class="ai-vis__proc"><div class="gx gx-proc" data-gx data-gx-proc aria-hidden="true">
+ <div class="gx-proc__h"><span><b>Extracting policy data</b><small>This usually takes a moment per document.</small></span><span class="gx-prog">In progress</span></div>
+ <div class="gx-proc__m">
+  <div class="gx-ring"><svg viewBox="0 0 96 96"><circle class="tr" cx="48" cy="48" r="40"/><circle class="pr" cx="48" cy="48" r="40" data-gx-ring/></svg><span class="gx-ring__n"><b data-gx-pct>70</b><small>percent</small></span></div>
+  <div class="gx-steps">
+   <div class="gx-step is-done"><i><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-check"/></svg></i>Secure upload</div>
+   <div class="gx-step is-done"><i><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-check"/></svg></i>Read document</div>
+   <div class="gx-step is-now"><i><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-check"/></svg></i>AI extraction</div>
+   <div class="gx-step"><i><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-check"/></svg></i>Validate fields</div>
+   <div class="gx-step"><i><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-check"/></svg></i>Prepare review</div>
+  </div>
+ </div>
+ <div class="gx-proc__f"><span>Document <b data-gx-doc>2</b> of 5</span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-lock"/></svg> Encrypted transfer</span></div>
+</div></div>
+          <div class="ai-vis__rev"><div class="gx gx-review" aria-hidden="true">
+ <div class="gx-review__h"><b>Review extracted policy data</b><small>Health.pdf · 2 of 3</small></div>
+ <div class="gx-review__r"><span>Customer</span><em class="ok">Reviewed</em></div>
+ <div class="gx-review__r"><span>Policy</span><em class="ok">Reviewed</em></div>
+ <div class="gx-review__r"><span>Premium</span><em class="chk">Check</em></div>
+ <div class="gx-review__r"><span>Members</span><em class="req">Required</em></div>
+ <div class="gx-review__f"><span>Skip policy</span><span class="is-p">Confirm &amp; next</span></div>
+</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="renewals" aria-labelledby="renewals-h">
+    <div class="wrap">
+      <div class="grid" data-reveal>
+        <h2 class="span-5" id="renewals-h">The renewals, on one screen</h2>
+        <div class="span-6 start-7 stack-4">
+          <p>Due, late, and already renewed. Open the list and look through a month of the book.</p>
+          <a class="link" href="#whatsapp">Remind customers on WhatsApp</a>
+        </div>
+      </div>
+      <div class="gx-stagewrap gx-stagewrap--ren fill" role="img" aria-label="The GrowEzy Renewals screen listing this month's renewals with their status, beside a WhatsApp renewal reminder that the customer answers with YES">
+        <div class="gx gx-ren" data-gx>
+<div class="gx-app gx-app--rail" aria-hidden="true"><aside class="gx-side"><div class="gx-side__logo"><img src="images/growezy-icon.png" alt=""></div><div class="gx-side__lbl">Workspace</div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-home"/></svg><span>Dashboard</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-users"/></svg><span>Customers</span></div><div class="gx-side__it is-on"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-refresh"/></svg><span>Renewals</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-target"/></svg><span>Leads</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-file"/></svg><span>Quotes</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-checksq"/></svg><span>Tasks</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-rupee"/></svg><span>Commission</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-clip"/></svg><span>Claims</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-pie"/></svg><span>Reports</span></div><div class="gx-side__lbl">Communication</div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-trend"/></svg><span>Campaigns</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-msg"/></svg><span>WhatsApp</span></div></aside>
+<div class="gx-main"><div class="gx-top"><span class="gx-top__crumb">GrowEzy ›</span><span class="gx-top__title">Renewals</span><span class="gx-top__sp"></span>
+<span class="gx-tbtn gx-tbtn--plan"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-okc"/></svg>Grow Plus</span><span class="gx-tbtn"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-help"/></svg>Quick help</span><span class="gx-tbtn"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-head"/></svg>Support</span>
+<span class="gx-tbtn"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-bell"/></svg><span class="gx-tbtn__dot">3</span></span><span class="gx-av">KR</span></div>
+<div class="gx-body">
+ <div class="gx-ph" data-gx-in><span class="gx-ph__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-cal"/></svg></span><span><h5>Renewals</h5><p>View and manage all renewals with calendar or list view</p></span><span class="gx-split"><span>Add Renewals</span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-chev"/></svg></span></span></div>
+ <div class="gx-kpis" style="margin-top:0">
+  <div class="gx-kpi" data-gx-in style="--d:1"><span class="gx-kpi__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-cal"/></svg></span><span><span class="gx-kpi__l">Current month renewals</span><span class="gx-kpi__v" data-gx-count="86">86</span></span></div>
+  <div class="gx-kpi" data-gx-in style="--d:2"><span class="gx-kpi__ic gx-kpi__ic--g"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-okc"/></svg></span><span><span class="gx-kpi__l">Renewed</span><span class="gx-kpi__v" data-gx-count="35" data-gx-renewed>35</span></span></div>
+  <div class="gx-kpi" data-gx-in style="--d:3"><span class="gx-kpi__ic gx-kpi__ic--r"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-xc"/></svg></span><span><span class="gx-kpi__l">Lost</span><span class="gx-kpi__v" data-gx-count="4">4</span></span></div>
+  <div class="gx-kpi" data-gx-in style="--d:4"><span class="gx-kpi__ic gx-kpi__ic--v"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-rupee"/></svg></span><span><span class="gx-kpi__l">Premium collected</span><span class="gx-kpi__v">₹4.2L</span></span></div>
+ </div>
+ <div class="gx-card" data-gx-in style="--d:5">
+  <div class="gx-toolbar"><span class="gx-tab gx-tab--total">Total <i>86</i></span><span class="gx-tab gx-tab--pend">Pending <i>41</i></span><span class="gx-tab gx-tab--over">Overdue <i>6</i></span><span class="gx-tab gx-tab--ren">Renewed <i>35</i></span><span class="gx-tab gx-tab--lost">Lost <i>4</i></span><span class="gx-tab gx-tab--over">Reconciliation <i>9</i></span>
+   <span class="gx-views"><span>daily</span><span>weekly</span><span>monthly</span><span class="is-on">list</span></span></div>
+  <table class="gx-table"><thead><tr><th>Customer</th><th>Mobile</th><th>Policy</th><th>Status</th><th>Due</th><th>Days</th><th>Premium</th><th></th></tr></thead><tbody><tr data-gx-in style="--d:3" data-gx-flip><td><span class="gx-cust"><i style="background:#dfe8b8">RI</i><b>Ramesh Iyer</b></span></td><td>98201 4xxxx</td><td><span class="gx-pol" style="--c:#f59e0b">Motor</span></td><td><span class="gx-pill gx-pill--pend"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-clock"/></svg>Pending</span></td><td>18 Nov</td><td><span class="gx-days gx-days--hot">8</span></td><td class="num">₹14,820</td><td><span class="gx-acts"><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-eye"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-edit"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-check"/></svg></span></span></td></tr><tr data-gx-in style="--d:4"><td><span class="gx-cust"><i style="background:#cfe0f1">MN</i><b>Meera Nair</b></span></td><td>99300 1xxxx</td><td><span class="gx-pol" style="--c:#10b981">Health</span></td><td><span class="gx-pill gx-pill--pend"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-clock"/></svg>Pending</span></td><td>21 Nov</td><td><span class="gx-days">11</span></td><td class="num">₹23,600</td><td><span class="gx-acts"><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-eye"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-edit"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-check"/></svg></span></span></td></tr><tr data-gx-in style="--d:5"><td><span class="gx-cust"><i style="background:#f1dccb">AD</i><b>Anil Deshmukh</b></span></td><td>98190 7xxxx</td><td><span class="gx-pol" style="--c:#10b981">Health</span></td><td><span class="gx-pill gx-pill--ren"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-okc"/></svg>Renewed</span></td><td>23 Nov</td><td><span class="gx-days">13</span></td><td class="num">₹18,450</td><td><span class="gx-acts"><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-eye"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-edit"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-check"/></svg></span></span></td></tr><tr data-gx-in style="--d:6"><td><span class="gx-cust"><i style="background:#e4daf5">SK</i><b>Sunita Kale</b></span></td><td>97690 2xxxx</td><td><span class="gx-pol" style="--c:#f59e0b">Motor</span></td><td><span class="gx-pill gx-pill--over"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-alert"/></svg>Overdue</span></td><td>06 Nov</td><td><span class="gx-days gx-days--hot">−4</span></td><td class="num">₹9,310</td><td><span class="gx-acts"><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-eye"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-edit"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-check"/></svg></span></span></td></tr><tr data-gx-in style="--d:7"><td><span class="gx-cust"><i style="background:#d4f0e2">VJ</i><b>Vikram Joshi</b></span></td><td>98330 5xxxx</td><td><span class="gx-pol" style="--c:#8b5cf6">SME</span></td><td><span class="gx-pill gx-pill--pend"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-clock"/></svg>Pending</span></td><td>28 Nov</td><td><span class="gx-days">18</span></td><td class="num">₹41,200</td><td><span class="gx-acts"><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-eye"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-edit"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-check"/></svg></span></span></td></tr><tr data-gx-in style="--d:8"><td><span class="gx-cust"><i style="background:#dfe8b8">PG</i><b>Pooja Gupta</b></span></td><td>99870 3xxxx</td><td><span class="gx-pol" style="--c:#f59e0b">Motor</span></td><td><span class="gx-pill gx-pill--ren"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-okc"/></svg>Renewed</span></td><td>29 Nov</td><td><span class="gx-days">19</span></td><td class="num">₹11,980</td><td><span class="gx-acts"><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-eye"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-edit"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-check"/></svg></span></span></td></tr><tr data-gx-in style="--d:9"><td><span class="gx-cust"><i style="background:#cfe0f1">HB</i><b>Harish Bhat</b></span></td><td>98210 6xxxx</td><td><span class="gx-pol" style="--c:#8b5cf6">SME</span></td><td><span class="gx-pill gx-pill--lost"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-xc"/></svg>Lost</span></td><td>30 Nov</td><td><span class="gx-days">20</span></td><td class="num">₹27,500</td><td><span class="gx-acts"><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-eye"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-edit"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-check"/></svg></span></span></td></tr></tbody></table>
+ </div>
+</div></div></div>
+<div class="wa-phone gx-ren__phone" aria-hidden="true"><div class="wa-screen"><div class="wa-island"></div><div class="wa-status"><span>9:41</span><span class="wa-status__r"><svg width="17" height="11" viewBox="0 0 17 11"><rect x="0" y="7" width="3" height="4" rx=".8"/><rect x="4.5" y="5" width="3" height="6" rx=".8"/><rect x="9" y="2.5" width="3" height="8.5" rx=".8"/><rect x="13.5" y="0" width="3" height="11" rx=".8"/></svg><svg width="15" height="11" viewBox="0 0 15 11"><path d="M7.5 2.3c2 0 3.9.8 5.3 2.2l1-1A8.9 8.9 0 0 0 7.5.9 8.9 8.9 0 0 0 1.2 3.5l1 1a7.5 7.5 0 0 1 5.3-2.2zm0 3c1.2 0 2.3.5 3.2 1.3l1-1a5.9 5.9 0 0 0-8.4 0l1 1c.9-.8 2-1.3 3.2-1.3zm0 3a1.4 1.4 0 0 0-1.1.5l1.1 1.1 1.1-1.1a1.4 1.4 0 0 0-1.1-.5z"/></svg><svg width="25" height="12" viewBox="0 0 25 12"><rect x=".5" y=".5" width="21" height="11" rx="3.2" fill="none" stroke="#000" stroke-opacity=".4"/><rect x="2" y="2" width="16" height="8" rx="2"/><path d="M23 4v4c.8-.3 1.3-1.1 1.3-2S23.8 4.3 23 4z" fill-opacity=".45"/></svg></span></div><div class="wa-head"><span class="wa-back"><svg viewBox="0 0 11 19"><path d="M9.5 1.5 2 9.5l7.5 8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>12</span><span class="wa-av">RI</span><span class="wa-who"><b>Ramesh Iyer</b><small>online</small></span><span class="wa-acts"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="13" height="12" rx="3"/><path d="M15 10.5l6-3.5v10l-6-3.5"/></svg><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span></div><div class="wa-chat" data-gx-wa><span class="wa-day">Today</span><span class="wa-sys">Messages to this business are secured by WhatsApp. Tap to learn more.</span><div class="wa-msg wa-msg--out"><h6>Policy renewal due</h6>Hi Ramesh, your Motor policy expires on 18 Nov. Reply YES to renew or call us for help.<span class="wa-ft">GrowEzy Insurance</span><span class="wa-meta">10:24<svg class="wa-tick" viewBox="0 0 16 11" aria-hidden="true"><path d="M11.07.65a.46.46 0 0 0-.32-.13.44.44 0 0 0-.35.16L4.5 7.97 2.2 5.8a.45.45 0 0 0-.32-.12.46.46 0 0 0-.34.15l-.4.41a.46.46 0 0 0 .02.65l2.98 2.82a.6.6 0 0 0 .84-.03l6.5-8.05a.45.45 0 0 0-.06-.6zM15.07.65a.46.46 0 0 0-.32-.13.44.44 0 0 0-.35.16L8.5 7.97l-.9-.86-.62.77 1.18 1.12a.6.6 0 0 0 .84-.03l6.5-8.05a.45.45 0 0 0-.06-.6z" fill="currentColor"/></svg></span></div><div class="wa-qr"><span><svg viewBox="0 0 24 24"><polyline points="9 14 4 9 9 4"/><path d="M20 20v-7a4 4 0 0 0-4-4H4"/></svg>Renew now</span><span><svg viewBox="0 0 24 24"><polyline points="9 14 4 9 9 4"/><path d="M20 20v-7a4 4 0 0 0-4-4H4"/></svg>Call me</span></div><div class="wa-msg wa-msg--in" data-gx-wa-reply>YES, please renew it<span class="wa-meta">10:31</span></div><div class="wa-msg wa-msg--out" data-gx-wa-doc><div class="wa-doc"><span class="wa-doc__ic">PDF</span><span><b>Motor_Policy.pdf</b><small>2 pages · 184 kB</small></span></div>Renewed. Here is your new policy, valid till 17 Nov 2027.<span class="wa-meta">10:33<svg class="wa-tick" viewBox="0 0 16 11" aria-hidden="true"><path d="M11.07.65a.46.46 0 0 0-.32-.13.44.44 0 0 0-.35.16L4.5 7.97 2.2 5.8a.45.45 0 0 0-.32-.12.46.46 0 0 0-.34.15l-.4.41a.46.46 0 0 0 .02.65l2.98 2.82a.6.6 0 0 0 .84-.03l6.5-8.05a.45.45 0 0 0-.06-.6zM15.07.65a.46.46 0 0 0-.32-.13.44.44 0 0 0-.35.16L8.5 7.97l-.9-.86-.62.77 1.18 1.12a.6.6 0 0 0 .84-.03l6.5-8.05a.45.45 0 0 0-.06-.6z" fill="currentColor"/></svg></span></div></div><div class="wa-bar"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg><span class="wa-bar__in"></span><svg viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10v1a7 7 0 0 0 14 0v-1M12 18v4"/></svg></div></div></div>
+</div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <section class="section" id="whatsapp" aria-labelledby="whatsapp-h">
+    <div class="wrap">
+      <div class="grid" data-reveal>
+        <h2 class="span-5" id="whatsapp-h">WhatsApp, next to the customer</h2>
+        <div class="span-6 start-7 stack-4">
+          <p>On Grow Plus and Grow Pro the inbox sits inside the book. Open a chat and see the reply beside the policy. You pay WhatsApp’s message cost, with no markup from us.</p>
+          <a class="link" href="#pricing">WhatsApp on Grow Plus and Pro</a>
+        </div>
+      </div>
+      <div class="gx-stagewrap gx-stagewrap--wa fill" role="img" aria-label="The GrowEzy WhatsApp inbox: a chat list, Ramesh Iyer's thread where his renewal was confirmed and the policy PDF sent, and his details">
+        <div class="gx gx-app gx-app--rail gx-wa" data-gx aria-hidden="true"><aside class="gx-side"><div class="gx-side__logo"><img src="images/growezy-icon.png" alt=""></div><div class="gx-side__lbl">Workspace</div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-home"/></svg><span>Dashboard</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-users"/></svg><span>Customers</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-refresh"/></svg><span>Renewals</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-target"/></svg><span>Leads</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-file"/></svg><span>Quotes</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-checksq"/></svg><span>Tasks</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-rupee"/></svg><span>Commission</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-clip"/></svg><span>Claims</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-pie"/></svg><span>Reports</span></div><div class="gx-side__lbl">Communication</div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-trend"/></svg><span>Campaigns</span></div><div class="gx-side__it is-on"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-msg"/></svg><span>WhatsApp</span></div></aside>
+<div class="gx-main" style="display:grid;grid-template-rows:auto auto 1fr"><div class="gx-top"><span class="gx-top__crumb">GrowEzy ›</span><span class="gx-top__title">WhatsApp Business</span><span class="gx-top__sp"></span>
+<span class="gx-tbtn gx-tbtn--plan"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-okc"/></svg>Grow Plus</span><span class="gx-tbtn"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-help"/></svg>Quick help</span><span class="gx-tbtn"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-head"/></svg>Support</span>
+<span class="gx-tbtn"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-bell"/></svg><span class="gx-tbtn__dot">3</span></span><span class="gx-av">KR</span></div>
+<div class="gx-watabs"><span class="is-on">Inbox</span><span>Templates</span><span>Analytics</span><span>Settings</span></div>
+<div class="gx-inbox">
+ <div class="gx-inbox__list">
+  <div class="gx-inbox__lh"><b>Chats</b><span class="gx-search"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-search"/></svg>Search name, phone or message</span><span class="gx-chips"><span class="is-on">All</span><span>Unread</span><span>Needs reply</span><span>Open</span></span></div>
+  <div class="gx-chat-row is-on"><i style="background:#dfe8b8">RI</i><b>Ramesh Iyer</b><time>10:31</time><span>YES</span></div>
+  <div class="gx-chat-row"><i style="background:#cfe0f1">MN</i><b>Meera Nair</b><time>10:12</time><span>Can I add my mother to the policy?</span><em>2</em></div>
+  <div class="gx-chat-row"><i style="background:#f1dccb">FS</i><b>Faisal Shaikh</b><time>09:48</time><span>Thank you 🙏</span></div>
+  <div class="gx-chat-row"><i style="background:#e4daf5">PG</i><b>Pooja Gupta</b><time>Yesterday</time><span>Please share the claim form</span><em>1</em></div>
+  <div class="gx-chat-row"><i style="background:#d4f0e2">VJ</i><b>Vikram Joshi</b><time>Yesterday</time><span>Quote for shop insurance received</span></div>
+ </div>
+ <div class="gx-thread">
+  <div class="gx-thread__h"><i>RI</i><span><b>Ramesh Iyer</b><small>+91 98201 4xxxx · Reply window open</small></span></div>
+  <div class="gx-thread__b" data-gx-thread>
+   <span class="gx-day">Today</span>
+   <div class="gx-bub gx-bub--out"><h6>Policy renewal due</h6>Hi Ramesh, your Motor policy expires on 18 Nov. Reply YES to renew or call us for help.<span class="gx-bub__ft">GrowEzy Insurance</span><small>10:24 <em>✓✓</em></small></div>
+   <div class="gx-bub gx-bub--in">YES<small>10:31</small></div>
+   <div class="gx-bub gx-bub--out" data-gx-thread-msg><span class="gx-bub__file"><img src="assets/icons/pdf.svg" alt="">Motor_Policy.pdf</span>Done, Ramesh. Your renewed policy is attached.<small>10:33 <em>✓✓</em></small></div>
+  </div>
+  <div class="gx-compose"><span>⚡ Quick</span><span>Type a message</span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-send"/></svg></span></div>
+ </div>
+ <div class="gx-det">
+  <div><b>Customer</b><span>Ramesh Iyer</span></div>
+  
+  <div><b>Status</b><span class="gx-ls" style="--bg:#f4f7e8;--c:#5d6c18">Open</span></div>
+  <div><b>Reply window</b><span>23h 40m left</span></div>
+  <div><b>Last activity</b><span>10:33 today</span></div>
+ </div>
+</div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="campaigns" aria-labelledby="campaigns-h">
+    <div class="wrap">
+      <div class="grid">
+        <div class="span-5 stack-5" data-reveal>
+          <h2 id="campaigns-h">One message, for the people you choose</h2>
+          <p class="t-lead">Birthdays, festivals, and renewals. Look at a campaign and see each customer’s own name on the message.</p>
+          <ul class="checks">
+            <li><span>WhatsApp, SMS, or email</span></li>
+            <li><span>Send now, or later</span></li>
+            <li><span>A greeting with the customer’s name</span></li>
+          </ul>
+        </div>
+        <div class="span-7 start-6 camp-vis">
+          <div class="camp-col"><div class="gx gx-wiz" data-gx data-gx-camp aria-hidden="true">
+ <div class="gx-wiz__h"><b>New Campaign</b><small>Choose who to reach, how to send, and when.</small></div>
+ <div class="gx-steps2"><span class="is-done">Audience</span><span class="is-done">Channel</span><span class="is-now">Message</span><span>Send</span></div>
+ <div class="gx-wiz__row"><span>Audience</span><b>Birthdays &amp; occasions · Festival greetings · <em>1,248</em></b></div>
+ <div class="gx-wiz__row"><span>Channel</span><b class="gx-chans"><span class="is-on"><img src="assets/icons/whatsapp.svg" alt="">WhatsApp · Templates and rich media</span></b></div>
+ <div class="gx-wiz__row"><span>Message</span><b class="gx-merge">Happy Diwali, <mark data-gx-name>Meera</mark>. Wishing your family a safe and prosperous year. Call {{Support phone}} for anything you need.</b></div>
+ <div class="gx-wiz__row"><span>Add</span><b class="gx-chans"><span>Email attachment</span><span>Personalized video</span><span class="is-on">Personalized images</span></b></div>
+ <div class="gx-wiz__row gx-wiz__prev"><span>Preview</span><b><div class="gx-greet" aria-hidden="true"><span class="gx-greet__k">Happy Diwali</span><b data-gx-name>Meera</b><span>From Kavita Rao · your insurance advisor</span><span class="gx-greet__lamp"></span></div></b></div>
+ <div class="gx-wiz__row"><span>Send</span><b><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-cal"/></svg> Schedule · 1 Nov, 9:00 am</b></div>
+</div></div>
+          <figure class="camp-photo"><img src="images/festive-phone-800.jpg" alt="A customer at home during Diwali smiling at a greeting on her phone" loading="lazy" width="600" height="900">
+            <div class="camp-photo__stats"><div class="gx gx-cstats" data-gx aria-hidden="true"><b>Campaign analytics</b><div><span><small>Total sent</small><em data-gx-count="1248">1,248</em></span><span><small>Delivered</small><em data-gx-count="1231">1,231</em></span><span><small>Delivery rate</small><em>98.6%</em></span></div></div></div></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="pipeline" aria-labelledby="pipeline-h">
+    <div class="wrap">
+      <div class="grid" data-reveal>
+        <h2 class="span-5" id="pipeline-h">Leads, quotes, and claims stay in the book</h2>
+        <div class="span-6 start-7 stack-4">
+          <p>Follow an enquiry until it becomes a customer, and a claim until it closes. The board is there to look through.</p>
+          <a class="link" href="#numbers">See your reports</a>
+        </div>
+      </div>
+      <div class="gx-stagewrap gx-stagewrap--float fill" role="img" aria-label="The GrowEzy Leads table with lead status by product, a claim card moving from Submitted to Open, and a task on the team board">
+        <div class="gx gx-app gx-app--rail gx-leads" data-gx data-gx-leads aria-hidden="true"><aside class="gx-side"><div class="gx-side__logo"><img src="images/growezy-icon.png" alt=""></div><div class="gx-side__lbl">Workspace</div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-home"/></svg><span>Dashboard</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-users"/></svg><span>Customers</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-refresh"/></svg><span>Renewals</span></div><div class="gx-side__it is-on"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-target"/></svg><span>Leads</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-file"/></svg><span>Quotes</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-checksq"/></svg><span>Tasks</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-rupee"/></svg><span>Commission</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-clip"/></svg><span>Claims</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-pie"/></svg><span>Reports</span></div><div class="gx-side__lbl">Communication</div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-trend"/></svg><span>Campaigns</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-msg"/></svg><span>WhatsApp</span></div></aside>
+<div class="gx-main"><div class="gx-top"><span class="gx-top__crumb">GrowEzy ›</span><span class="gx-top__title">Leads</span><span class="gx-top__sp"></span>
+<span class="gx-tbtn gx-tbtn--plan"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-okc"/></svg>Grow Plus</span><span class="gx-tbtn"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-help"/></svg>Quick help</span><span class="gx-tbtn"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-head"/></svg>Support</span>
+<span class="gx-tbtn"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-bell"/></svg><span class="gx-tbtn__dot">3</span></span><span class="gx-av">KR</span></div>
+<div class="gx-body">
+ <div class="gx-ph" data-gx-in><span class="gx-ph__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-target"/></svg></span><span><h5>Leads</h5><p>View, manage and track lead source and status</p></span><span class="gx-split"><span>Add Lead</span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-chev"/></svg></span></span></div>
+ <div class="gx-kpis gx-kpis--5" style="margin-top:0">
+  <div class="gx-kpi" data-gx-in style="--d:1"><span class="gx-kpi__ic gx-kpi__ic--a"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-target"/></svg></span><span><span class="gx-kpi__l">Motor Leads</span><span class="gx-kpi__v">42</span></span></div>
+  <div class="gx-kpi" data-gx-in style="--d:2"><span class="gx-kpi__ic gx-kpi__ic--g"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-target"/></svg></span><span><span class="gx-kpi__l">Health Leads</span><span class="gx-kpi__v">31</span></span></div>
+  <div class="gx-kpi" data-gx-in style="--d:3"><span class="gx-kpi__ic gx-kpi__ic--v"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-target"/></svg></span><span><span class="gx-kpi__l">SME Leads</span><span class="gx-kpi__v">9</span></span></div>
+  <div class="gx-kpi" data-gx-in style="--d:4"><span class="gx-kpi__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-okc"/></svg></span><span><span class="gx-kpi__l">Converted</span><span class="gx-kpi__v"><span data-gx-conv>18</span> <small>· 22%</small></span></span></div>
+ </div>
+ <div class="gx-card" data-gx-in style="--d:5"><table class="gx-table"><thead><tr><th>Name</th><th>Mobile</th><th>Motor</th><th>Health</th><th>SME</th><th>Actions</th></tr></thead><tbody><tr data-gx-in style="--d:3" data-gx-lead><td><span class="gx-cust"><i style="background:#cfe0f1">NS</i><b>Neha Sethi</b></span></td><td>98190 2xxxx</td><td><span class="gx-ls" style="--bg:#f4f7e8;--c:#5d6c18">In progress</span></td><td><span class="gx-ls" style="--bg:#fef3c7;--c:#b45309">Not Contacted</span></td><td><span class="gx-ls" style="--bg:transparent;--c:#94a3b8">—</span></td><td><span class="gx-acts"><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-eye"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-edit"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-cal"/></svg></span></span></td></tr><tr data-gx-in style="--d:4"><td><span class="gx-cust"><i style="background:#f1dccb">RK</i><b>Rohan Kapoor</b></span></td><td>99300 7xxxx</td><td><span class="gx-ls" style="--bg:#fef3c7;--c:#b45309">Not Contacted</span></td><td><span class="gx-ls" style="--bg:transparent;--c:#94a3b8">—</span></td><td><span class="gx-ls" style="--bg:transparent;--c:#94a3b8">—</span></td><td><span class="gx-acts"><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-eye"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-edit"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-cal"/></svg></span></span></td></tr><tr data-gx-in style="--d:5"><td><span class="gx-cust"><i style="background:#e4daf5">RA</i><b>Rukhsar Ali</b></span></td><td>98330 1xxxx</td><td><span class="gx-ls" style="--bg:transparent;--c:#94a3b8">—</span></td><td><span class="gx-ls" style="--bg:transparent;--c:#94a3b8">—</span></td><td><span class="gx-ls" style="--bg:#f4f7e8;--c:#5d6c18">In progress</span></td><td><span class="gx-acts"><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-eye"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-edit"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-cal"/></svg></span></span></td></tr><tr data-gx-in style="--d:6"><td><span class="gx-cust"><i style="background:#dfe8b8">KR</i><b>Kavita Rao</b></span></td><td>97690 4xxxx</td><td><span class="gx-ls" style="--bg:transparent;--c:#94a3b8">—</span></td><td><span class="gx-ls" style="--bg:#d1fae5;--c:#047857">Converted</span></td><td><span class="gx-ls" style="--bg:transparent;--c:#94a3b8">—</span></td><td><span class="gx-acts"><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-eye"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-edit"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-cal"/></svg></span></span></td></tr><tr data-gx-in style="--d:7"><td><span class="gx-cust"><i style="background:#d4f0e2">TS</i><b>Tarun Shah</b></span></td><td>98200 6xxxx</td><td><span class="gx-ls" style="--bg:#fee2e2;--c:#b91c1c">Lost</span></td><td><span class="gx-ls" style="--bg:transparent;--c:#94a3b8">—</span></td><td><span class="gx-ls" style="--bg:transparent;--c:#94a3b8">—</span></td><td><span class="gx-acts"><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-eye"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-edit"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-cal"/></svg></span></span></td></tr><tr data-gx-in style="--d:8"><td><span class="gx-cust"><i style="background:#cfe0f1">VJ</i><b>Vikram Joshi</b></span></td><td>98330 5xxxx</td><td><span class="gx-ls" style="--bg:transparent;--c:#94a3b8">—</span></td><td><span class="gx-ls" style="--bg:transparent;--c:#94a3b8">—</span></td><td><span class="gx-ls" style="--bg:#d1fae5;--c:#047857">Converted</span></td><td><span class="gx-acts"><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-eye"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-edit"/></svg></span><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-cal"/></svg></span></span></td></tr></tbody></table></div>
+</div></div></div>
+        <div class="pipe-claim"><div class="gx gx-claimcard" aria-hidden="true">
+ <div class="gx-claimcard__h"><i style="background:#e4daf5">PG</i><span><b>Pooja Gupta</b><small>Motor · #1042 · 04 Nov · 3 docs</small></span><span class="gx-ls" style="--bg:#f4f7e8;--c:#5d6c18">In progress</span></div>
+ <div class="gx-track"><span class="is-done">Submitted</span><span class="is-now">Open</span><span>Closed</span></div>
+</div></div>
+        <div class="pipe-task"><div class="gx gx-taskcard" aria-hidden="true">
+ <div class="gx-taskcard__col"><b>In Progress</b><i>3</i></div>
+ <div class="gx-taskcard__c"><span class="gx-prio">High</span><b>Call Kavita Rao about health top-up</b><small><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-clock"/></svg>Today, 4:00 pm · Email reminder 30 min before</small><span class="gx-taskcard__av"><i style="background:#cfe0f1">SM</i></span></div>
+</div></div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="section" id="numbers" aria-labelledby="numbers-h">
+    <div class="wrap">
+      <div class="grid" data-reveal>
+        <h2 class="span-5" id="numbers-h">The business, in one view</h2>
+        <div class="span-6 start-7 stack-4">
+          <p>Premium, renewals, and the book. On Grow Plus and Grow Pro, commission sits beside them. Download a sheet when you want Excel.</p>
+          <a class="link" href="#pricing">Commission and team tools on Grow Plus and Pro</a>
+        </div>
+      </div>
+      <div class="gx-stagewrap gx-stagewrap--float fill" role="img" aria-label="GrowEzy Business Reports with premium and policy figures and the product mix, beside a commission reconciliation summary and the team's business targets">
+        <div class="gx gx-app gx-app--rail gx-rep2" data-gx aria-hidden="true"><aside class="gx-side"><div class="gx-side__logo"><img src="images/growezy-icon.png" alt=""></div><div class="gx-side__lbl">Workspace</div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-home"/></svg><span>Dashboard</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-users"/></svg><span>Customers</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-refresh"/></svg><span>Renewals</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-target"/></svg><span>Leads</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-file"/></svg><span>Quotes</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-checksq"/></svg><span>Tasks</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-rupee"/></svg><span>Commission</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-clip"/></svg><span>Claims</span></div><div class="gx-side__it is-on"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-pie"/></svg><span>Reports</span></div><div class="gx-side__lbl">Communication</div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-trend"/></svg><span>Campaigns</span></div><div class="gx-side__it"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-msg"/></svg><span>WhatsApp</span></div></aside>
+<div class="gx-main"><div class="gx-top"><span class="gx-top__crumb">GrowEzy ›</span><span class="gx-top__title">Reports</span><span class="gx-top__sp"></span>
+<span class="gx-tbtn gx-tbtn--plan"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-okc"/></svg>Grow Plus</span><span class="gx-tbtn"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-help"/></svg>Quick help</span><span class="gx-tbtn"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-head"/></svg>Support</span>
+<span class="gx-tbtn"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-bell"/></svg><span class="gx-tbtn__dot">3</span></span><span class="gx-av">KR</span></div>
+<div class="gx-body">
+ <div class="gx-ph" data-gx-in><span class="gx-ph__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-pie"/></svg></span><span><h5>Business Reports &amp; Analytics</h5><p>Charts, summaries and exports for your book of business</p></span><span class="gx-split"><span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-upload"/></svg>Export XLSX</span></span></div>
+ <div class="gx-rtabs"><span class="is-on">Business</span><span>Product</span><span>Company</span><span>Renewals</span><span>Leads</span><span>Quotes</span><span>Commission</span><span>Groups</span><span>Custom</span></div>
+ <div class="gx-card gx-panel" data-gx-in style="--d:2"><div class="gx-panel__h"><b>Premium &amp; Policies</b><span>Apr–Nov</span></div>
+  <div class="gx-kpis gx-kpis--3">
+   <div class="gx-kpi"><span><span class="gx-kpi__l">Net premium</span><span class="gx-kpi__v">₹41.8L</span></span></div>
+   <div class="gx-kpi"><span><span class="gx-kpi__l">New business premium</span><span class="gx-kpi__v">₹13.5L</span></span></div>
+   <div class="gx-kpi"><span><span class="gx-kpi__l">Growth vs last year</span><span class="gx-kpi__v">+18%</span></span></div>
+   <div class="gx-kpi"><span><span class="gx-kpi__l">Avg premium per policy</span><span class="gx-kpi__v">₹5,470</span></span></div>
+   <div class="gx-kpi"><span><span class="gx-kpi__l">Total policies</span><span class="gx-kpi__v" data-gx-count="764">764</span></span></div>
+   <div class="gx-kpi"><span><span class="gx-kpi__l">New business policies</span><span class="gx-kpi__v" data-gx-count="241">241</span></span></div>
+  </div></div>
+ <div class="gx-card gx-panel" data-gx-in style="--d:3"><div class="gx-panel__h"><b>Product mix</b><span>Motor · Health · SME</span></div>
+  <div class="gx-bars"><span style="--k:50%;--c:#f59e0b"><b>Motor</b><i></i><em>₹20.9L</em></span><span style="--k:33%;--c:#10b981"><b>Health</b><i></i><em>₹13.8L</em></span><span style="--k:17%;--c:#8b5cf6"><b>SME</b><i></i><em>₹7.1L</em></span></div></div>
+</div></div></div>
+        <div class="num-recon"><div class="gx gx-recon" aria-hidden="true"><b><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-rupee"/></svg>Reconciliation summary</b><div><span><small>Rows in file</small><em>312</em></span><span><small>Matched</small><em class="ok">298</em></span><span><small>Unmatched</small><em class="bad">14</em></span></div><p>Expected vs statement commission, with the variance per policy.</p></div></div>
+        <div class="num-tgt"><div class="gx gx-tgtcard" data-gx aria-hidden="true">
+ <div class="gx-tgtcard__h"><b>Business Targets</b><span class="gx-dtabs2"><span class="is-on">Performance</span><span>Targets</span></span></div>
+ <div class="gx-mem"><i style="background:#dfe8b8">AT</i><b>Arjun Thakur</b><small>Net premium · ₹6.4L of ₹6L</small><span class="gx-st gx-st--x">Exceeded</span><span class="gx-tgt"><i style="--k:100%"></i></span></div>
+ <div class="gx-mem"><i style="background:#cfe0f1">SM</i><b>Shalini More</b><small>Renewal conversion · 86% of 95%</small><span class="gx-st gx-st--t">On track</span><span class="gx-tgt"><i style="--k:90%"></i></span></div>
+ <div class="gx-mem"><i style="background:#e4daf5">NP</i><b>Neha Pillai</b><small>No. of policies · 14 of 25</small><span class="gx-st gx-st--b">Behind</span><span class="gx-tgt"><i style="--k:56%"></i></span></div>
+</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="more" aria-labelledby="more-h">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <h2 id="more-h">Easy to start, easy to use</h2>
+      </div>
+      <div class="mx" data-reveal>
+        <article class="mx__big" style="--i:0">
+          <img src="images/import-sheet-800.jpg" srcset="images/import-sheet-800.jpg 800w, images/import-sheet.jpg 1536w" sizes="(min-width: 1024px) 45vw, 92vw" alt="An advisor importing his customer list from Excel" loading="lazy" width="1536" height="1024">
+          <div class="mx__cap"><h3>Bring your Excel as it is</h3><p>Your existing customer list is cleaned and imported in one go.</p></div>
+        </article>
+        <article class="mx__big mx__big--field" style="--i:1">
+          <img src="images/field-phone-800.jpg" srcset="images/field-phone-800.jpg 600w, images/field-phone.jpg 1024w" sizes="(min-width: 1024px) 45vw, 92vw" alt="An insurance advisor checking GrowEzy on his phone" loading="lazy" width="1024" height="1536">
+          <div class="mx__cap"><h3>Works on your phone</h3><p>Open GrowEzy in any browser. Nothing to install.</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="advisors" aria-labelledby="advisors-h">
+    <div class="wrap">
+      <div class="section-head" data-reveal>
+        <h2 id="advisors-h">Made for every insurance advisor</h2>
+        <p>Whether you work alone or run a large team, there is a plan that fits.</p>
+      </div>
+      <div class="grid" data-reveal>
+        <a class="tile span-4" href="#pricing" style="--i:0">
+          <div class="tile__media"><img src="images/advisor-solo-800.jpg" alt="An insurance advisor at her home office checking a customer message on her phone" loading="lazy" width="533" height="800"></div>
+          <div class="tile__head"><h3>Solo advisors</h3><span class="tile__price t-label">Grow Lite</span></div>
+          <p>You work alone and have up to about 250 customers. Keep everything organised in one place.</p>
+        </a>
+        <a class="tile span-4" href="#pricing" style="--i:1">
+          <div class="tile__media"><img src="images/agency-team-800.jpg" alt="Three colleagues at a small insurance agency working through renewals on a laptop" loading="lazy" width="800" height="533" style="object-position: 45% 50%"></div>
+          <div class="tile__head"><h3>Small agencies</h3><span class="tile__price t-label">Grow Plus</span></div>
+          <p>250 to 1,000 customers, a few insurers and 2 to 4 staff helping with renewals and claims.</p>
+        </a>
+        <a class="tile span-4" href="#pricing" style="--i:2">
+          <div class="tile__media"><img src="images/broker-office-800.jpg" alt="An insurance brokerage office with a team working at their desks" loading="lazy" width="800" height="533" style="object-position: 40% 50%"></div>
+          <div class="tile__head"><h3>Brokers and large agencies</h3><span class="tile__price t-label">Grow Pro</span></div>
+          <p>Over 1,000 customers and separate teams for sales and operations.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section ground-surface" style="--hm: 2" id="setup" aria-labelledby="setup-h" data-moment="line-carries-colour" data-moment-opts='{"from": "base"}'>
+    <div class="wrap">
+      <div class="section-head section-head--row">
+        <div><h2 id="setup-h">Get started in 3 easy steps</h2>
+        <p>Start with the customer list you already have. We help you set up.</p></div>
+      </div>
+      <div class="stps" data-stps>
+        <article class="stp" style="--i:0">
+          <div class="stp__media"><img src="images/step-import.jpg?v=2" alt="" width="1536" height="1024" loading="lazy"><span class="stp__num">01</span><span class="stp__when">Day 1</span></div>
+          <div class="stp__body"><h3>Add your customers</h3><p>Import your Excel list or add customers one by one. We help with large lists.</p><div class="stp__pills"><span>Upload Policy</span><span>Import from Excel</span><span>Manual Entry</span></div></div>
+        </article><article class="stp" style="--i:1">
+          <div class="stp__media"><img src="images/step-upload.jpg?v=2" alt="" width="1536" height="1024" loading="lazy"><span class="stp__num">02</span><span class="stp__when">Minutes</span></div>
+          <div class="stp__body"><h3>Add your policies</h3><p>Add the policy files. You check what is filled in, then save.</p><div class="stp__pills"><span>Motor</span><span>Health</span><span>SME</span><span>PDF only</span></div></div>
+        </article><article class="stp" style="--i:2">
+          <div class="stp__media"><img src="images/step-campaign.jpg?v=2" alt="" width="1536" height="1024" loading="lazy"><span class="stp__num">03</span><span class="stp__when">Ongoing</span></div>
+          <div class="stp__body"><h3>Turn on renewal reminders</h3><p>Choose who is due. Email is on every plan. WhatsApp and SMS are on Grow Plus and Grow Pro.</p><div class="stp__pills"><span>Renewal in 30 days</span><span>Repeat · Every day</span></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="pricing" data-bill-mode="monthly" aria-labelledby="pricing-h">
+    <div class="wrap">
+      <div class="section-head section-head--row">
+        <div>
+          <h2 id="pricing-h">Simple plans for every advisor</h2>
+          <p>One login, a small team, or a larger agency. Pick the plan that fits.</p>
+        </div>
+        <div class="bill" role="tablist" aria-label="Billing period">
+          <button type="button" role="tab" aria-selected="true" data-bill="monthly">Monthly</button>
+          <button type="button" role="tab" aria-selected="false" data-bill="yearly">Yearly<span class="save">save up to 25%</span></button>
+        </div>
+      </div>
+      <div class="pcards" data-reveal><article class="pcard" style="--i:0">
+          <div class="pcard__media"><img src="images/plan-lite.jpg?v=2" alt="" width="900" height="600" loading="lazy"></div>
+          <div class="pcard__body">
+            <div class="pcard__head"><h3>Grow Lite</h3><p>For advisors who work alone</p></div>
+            <p class="price" data-monthly="₹899" data-yearly="₹8,500"><span class="t-stat">₹899</span><small data-monthly="/ month" data-yearly="/ year">/ month</small><s class="price__was" aria-hidden="true" data-monthly="" data-yearly="₹10,788"></s></p>
+            <p class="plan-note" data-monthly="Billed monthly · save 21% on yearly · excluding GST" data-yearly="Works out to ₹708 a month · you save ₹2,288 · excluding GST">Billed monthly · save 21% on yearly · excluding GST</p>
+            <a class="pcard__cta" href="https://app.growezy.in/signup?plan=grow-lite">Choose Grow Lite<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <p class="pcard__inc">Everything to get started</p>
+            <ul class="pcard__list"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Customers, leads, quotes, renewals and claims</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Work with unlimited insurers</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>1,200</b> AI document uploads a year</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>AI assistant and unlimited email reminders</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>1 login · 5 GB storage</span></li></ul>
+          </div>
+        </article><article class="pcard pcard--feat card--plan is-featured" style="--i:1">
+          <div class="pcard__media"><img src="images/plan-plus.jpg?v=2" alt="" width="900" height="600" loading="lazy"><span class="pcard__badge">Most popular</span></div>
+          <div class="pcard__body">
+            <div class="pcard__head"><h3>Grow Plus</h3><p>For advisors with a small team</p></div>
+            <p class="price" data-monthly="₹1,899" data-yearly="₹17,500"><span class="t-stat">₹1,899</span><small data-monthly="/ month" data-yearly="/ year">/ month</small><s class="price__was" aria-hidden="true" data-monthly="" data-yearly="₹22,788"></s></p>
+            <p class="plan-note" data-monthly="Billed monthly · save 23% on yearly · excluding GST" data-yearly="Works out to ₹1,458 a month · you save ₹5,288 · excluding GST">Billed monthly · save 23% on yearly · excluding GST</p>
+            <a class="pcard__cta" href="https://app.growezy.in/signup?plan=grow-plus">Choose Grow Plus<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <p class="pcard__inc">Everything in Lite, plus</p>
+            <ul class="pcard__list"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Commission tracking</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>4</b> logins with roles and team reports</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>4,800</b> AI uploads and <b>4,800</b> SMS a year</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>WhatsApp Business inbox and campaigns</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Personalised greeting images · 10 GB</span></li></ul>
+          </div>
+        </article><article class="pcard" style="--i:2">
+          <div class="pcard__media"><img src="images/plan-pro.jpg?v=2" alt="" width="900" height="600" loading="lazy"></div>
+          <div class="pcard__body">
+            <div class="pcard__head"><h3>Grow Pro</h3><p>For brokers and large agencies</p></div>
+            <p class="price" data-monthly="₹2,499" data-yearly="₹22,500"><span class="t-stat">₹2,499</span><small data-monthly="/ month" data-yearly="/ year">/ month</small><s class="price__was" aria-hidden="true" data-monthly="" data-yearly="₹29,988"></s></p>
+            <p class="plan-note" data-monthly="Billed monthly · save 25% on yearly · excluding GST" data-yearly="Works out to ₹1,875 a month · you save ₹7,488 · excluding GST">Billed monthly · save 25% on yearly · excluding GST</p>
+            <a class="pcard__cta" href="https://app.growezy.in/signup?plan=grow-pro">Choose Grow Pro<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <p class="pcard__inc">Everything in Plus, plus</p>
+            <ul class="pcard__list"><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>8</b> logins with roles and targets</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>12,000</b> AI uploads and <b>12,000</b> SMS a year</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Personalised video in campaigns</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>Priority support with guided setup</span></li><li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span>25 GB storage</span></li></ul>
+          </div>
+        </article></div>
+      <div class="plan-ent">
+        <div class="plan-ent__ic"><img src="images/mod-team.jpg?v=2" alt="" width="520" height="520" loading="lazy"></div>
+        <p><b>Enterprise</b><span>More logins and a custom setup for IMFs, corporate agents and brokers.</span></p>
+        <a class="pcard__cta pcard__cta--ghost" href="#contact">Talk to our team<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <button class="cmp-btn" type="button" aria-expanded="true" aria-controls="compare">Hide comparison <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+      <div class="cmp" id="compare"><table><thead><tr><th>Feature</th><th>Grow Lite</th><th>Grow Plus</th><th>Grow Pro</th></tr></thead><tbody><tr class="cmp-g"><th colspan="4">Core</th></tr><tr><td>Agency partnerships</td><td>Unlimited</td><td>Unlimited</td><td>Unlimited</td></tr><tr><td>Customers, policies and documents</td><td><span class="cmp-y" aria-label="Included">✓</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td></tr><tr><td>Leads and quotes</td><td><span class="cmp-y" aria-label="Included">✓</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td></tr><tr><td>Renewals with reconciliation</td><td><span class="cmp-y" aria-label="Included">✓</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td></tr><tr><td>Claims management</td><td><span class="cmp-y" aria-label="Included">✓</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td></tr><tr><td>Calendar and task reminders</td><td><span class="cmp-y" aria-label="Included">✓</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td></tr><tr><td>Dashboard</td><td><span class="cmp-y" aria-label="Included">✓</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td></tr><tr><td>Business reports</td><td>Predefined</td><td>Advanced, custom, team</td><td>Advanced, custom, team</td></tr><tr><td>Commission rules and statement reconciliation</td><td><span class="cmp-n" aria-label="Not included">—</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td></tr><tr><td>Storage</td><td>5 GB</td><td>10 GB</td><td>25 GB</td></tr><tr class="cmp-g"><th colspan="4">AI</th></tr><tr><td>AI uploads a year (policies, renewal notices, quotes)</td><td>1,200</td><td>4,800</td><td>12,000</td></tr><tr><td>AI assistant</td><td><span class="cmp-y" aria-label="Included">✓</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td></tr><tr class="cmp-g"><th colspan="4">Team</th></tr><tr><td>Logins</td><td>1</td><td>4</td><td>8</td></tr><tr><td>Business targets and member dashboards</td><td><span class="cmp-n" aria-label="Not included">—</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td></tr><tr><td>Role-based access</td><td><span class="cmp-n" aria-label="Not included">—</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td></tr><tr><td>Team reports and analytics</td><td><span class="cmp-n" aria-label="Not included">—</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td></tr><tr class="cmp-g"><th colspan="4">Customer engagement</th></tr><tr><td>Email reminders and campaigns</td><td>Unlimited</td><td>Unlimited</td><td>Unlimited</td></tr><tr><td>SMS a year</td><td><span class="cmp-n" aria-label="Not included">—</span></td><td>4,800</td><td>12,000</td></tr><tr><td>WhatsApp Business API setup and campaigns</td><td><span class="cmp-n" aria-label="Not included">—</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td></tr><tr><td>Personalised creatives</td><td><span class="cmp-n" aria-label="Not included">—</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td><td><span class="cmp-y" aria-label="Included">✓</span></td></tr></tbody></table></div>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="grid fq">
+        <div class="span-5 stack-5">
+          <div class="stack-4">
+            <h2 id="faq-h">Frequently asked questions</h2>
+            <p class="muted">What advisors ask before they put their book on GrowEzy.</p>
+          </div>
+          <div class="fq-tabs" role="tablist" aria-label="Question topics" aria-orientation="vertical"><button type="button" role="tab" id="fq-t-start" aria-controls="fq-p-start" aria-selected="true" tabindex="0" class="fq-tab">Getting started<span>6</span></button><button type="button" role="tab" id="fq-t-data" aria-controls="fq-p-data" aria-selected="false" tabindex="-1" class="fq-tab">Your data<span>6</span></button><button type="button" role="tab" id="fq-t-work" aria-controls="fq-p-work" aria-selected="false" tabindex="-1" class="fq-tab">Daily work<span>6</span></button><button type="button" role="tab" id="fq-t-pricing" aria-controls="fq-p-pricing" aria-selected="false" tabindex="-1" class="fq-tab">Pricing<span>6</span></button><button type="button" role="tab" id="fq-t-messages" aria-controls="fq-p-messages" aria-selected="false" tabindex="-1" class="fq-tab">Messages<span>6</span></button><button type="button" role="tab" id="fq-t-help" aria-controls="fq-p-help" aria-selected="false" tabindex="-1" class="fq-tab">Help<span>6</span></button></div>
+          <a class="link" href="mailto:support@growezy.in">Email our team</a>
+        </div>
+        <div class="fq-panels span-6 start-7"><div class="fq-panel" role="tabpanel" id="fq-p-start" aria-labelledby="fq-t-start"><div class="fq-item is-open"><h3><button type="button" class="fq-q" aria-expanded="true" aria-controls="fq-a-start-0" id="fq-q-start-0"><span>What is GrowEzy?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-start-0" role="region" aria-labelledby="fq-q-start-0"><div><p>GrowEzy keeps your customers, policies, renewals, leads, quotes, claims and commission in one place, and sends reminders on WhatsApp, SMS and email. It is built for insurance advisors and brokers in India.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-start-1" id="fq-q-start-1"><span>Who is GrowEzy for?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-start-1" role="region" aria-labelledby="fq-q-start-1"><div><p>Advisors and POSPs who work alone, small teams, and brokers, IMFs and corporate agents with a larger book.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-start-2" id="fq-q-start-2"><span>Do I need technical skills?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-start-2" role="region" aria-labelledby="fq-q-start-2"><div><p>No. If you already use WhatsApp and Excel, you can use GrowEzy. Support AI inside the app walks you through a task when you are stuck.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-start-3" id="fq-q-start-3"><span>Can I bring the book I already have in Excel?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-start-3" role="region" aria-labelledby="fq-q-start-3"><div><p>Yes. Import customers from Excel, upload policy PDFs, or add people by hand. On Grow Plus and Grow Pro we help with large lists.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-start-4" id="fq-q-start-4"><span>Can I use GrowEzy on my phone?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-start-4" role="region" aria-labelledby="fq-q-start-4"><div><p>Yes. It opens in the browser on a phone, tablet or computer. There is no separate app to install.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-start-5" id="fq-q-start-5"><span>How is GrowEzy different from Excel?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-start-5" role="region" aria-labelledby="fq-q-start-5"><div><p>In Excel you have to remember renewal dates, documents and follow-ups yourself. GrowEzy keeps those together, reads a policy PDF into a record, and on Grow Plus and Grow Pro works out the commission.</p></div></div></div></div><div class="fq-panel" role="tabpanel" id="fq-p-data" aria-labelledby="fq-t-data" hidden><div class="fq-item is-open"><h3><button type="button" class="fq-q" aria-expanded="true" aria-controls="fq-a-data-0" id="fq-q-data-0"><span>Who owns my customer data?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-data-0" role="region" aria-labelledby="fq-q-data-0"><div><p>You do. The customers, policies and documents you add stay yours. GrowEzy uses them only to run the features you turn on, to support your workspace, and where the law requires it.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-data-1" id="fq-q-data-1"><span>Will GrowEzy sell my data or contact my customers?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-data-1" role="region" aria-labelledby="fq-q-data-1"><div><p>No. We do not sell or rent your customer list, and we do not use it to market GrowEzy or to sell anything to your customers. A message goes out only when you or someone on your team sends it.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-data-2" id="fq-q-data-2"><span>Does GrowEzy sell insurance?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-data-2" role="region" aria-labelledby="fq-q-data-2"><div><p>No. GrowEzy is software for advisors and brokers. It does not sell policies, give insurance advice, or decide a claim.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-data-3" id="fq-q-data-3"><span>Can another advisor see my book?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-data-3" role="region" aria-labelledby="fq-q-data-3"><div><p>No. Each agency has its own workspace. Only the people you add can sign in, and only to what their role allows.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-data-4" id="fq-q-data-4"><span>Can I limit what my staff see?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-data-4" role="region" aria-labelledby="fq-q-data-4"><div><p>Yes. On Grow Plus and Grow Pro you choose what each person can see or change, and you can set monthly targets. Grow Lite is a single login.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-data-5" id="fq-q-data-5"><span>Can I take my data if I leave?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-data-5" role="region" aria-labelledby="fq-q-data-5"><div><p>Yes. Export what you need while the workspace is active, or email support before you close it. After closure, what is kept follows our <a href="legal/privacy-policy.html">Privacy Policy</a> and any legal requirement, such as invoices.</p></div></div></div></div><div class="fq-panel" role="tabpanel" id="fq-p-work" aria-labelledby="fq-t-work" hidden><div class="fq-item is-open"><h3><button type="button" class="fq-q" aria-expanded="true" aria-controls="fq-a-work-0" id="fq-q-work-0"><span>How do renewal reminders work?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-work-0" role="region" aria-labelledby="fq-q-work-0"><div><p>Pick customers due in 7, 30 or 60 days, choose WhatsApp, SMS or email, and let the reminder repeat. You can also send a renewal notice after you upload it.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-work-1" id="fq-q-work-1"><span>Does GrowEzy track commission?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-work-1" role="region" aria-labelledby="fq-q-work-1"><div><p>Yes, on Grow Plus and Grow Pro. Set your rates, upload the insurer statement, and see what you should have received against what you got.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-work-2" id="fq-q-work-2"><span>What does the AI do with a policy PDF?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-work-2" role="region" aria-labelledby="fq-q-work-2"><div><p>It reads the PDF and fills in the customer, vehicle, cover and premium. You check it and save, and you can undo an upload. The AI does not decide a renewal, a claim, or what you tell the customer.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-work-3" id="fq-q-work-3"><span>Does it cover leads, quotes and claims?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-work-3" role="region" aria-labelledby="fq-q-work-3"><div><p>Yes. Follow a lead until it becomes a customer, a quote until it is accepted, and a claim until it closes.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-work-4" id="fq-q-work-4"><span>What reports can I download?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-work-4" role="region" aria-labelledby="fq-q-work-4"><div><p>Business, products, insurers, renewals, leads, quotes and commission. Each report downloads as Excel.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-work-5" id="fq-q-work-5"><span>Can I work with more than one insurer?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-work-5" role="region" aria-labelledby="fq-q-work-5"><div><p>Yes. Add every insurer you work with and keep the whole book in one place.</p></div></div></div></div><div class="fq-panel" role="tabpanel" id="fq-p-pricing" aria-labelledby="fq-t-pricing" hidden><div class="fq-item is-open"><h3><button type="button" class="fq-q" aria-expanded="true" aria-controls="fq-a-pricing-0" id="fq-q-pricing-0"><span>How much does GrowEzy cost?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-pricing-0" role="region" aria-labelledby="fq-q-pricing-0"><div><p>Grow Lite is ₹899 a month, Grow Plus ₹1,899 and Grow Pro ₹2,499. Prices exclude GST, which is added at checkout. Paid yearly, they work out to ₹708, ₹1,458 and ₹1,875 a month, also before GST.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-pricing-1" id="fq-q-pricing-1"><span>Are there any hidden charges?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-pricing-1" role="region" aria-labelledby="fq-q-pricing-1"><div><p>The price on the plan is the subscription. GST is extra. WhatsApp messages are charged at Meta’s rates, and setup of the number is included. SMS and AI uploads above your plan are charged at the rates shown here. There is no fee just to create the account.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-pricing-2" id="fq-q-pricing-2"><span>What does the free trial include?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-pricing-2" role="region" aria-labelledby="fq-q-pricing-2"><div><p>30 days on Grow Lite, the starter plan, with 100 AI uploads. There is no free trial on Grow Plus or Grow Pro. When the 30 days end, choose a paid plan to keep the same workspace. Your data stays there.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-pricing-3" id="fq-q-pricing-3"><span>Can I change my plan later?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-pricing-3" role="region" aria-labelledby="fq-q-pricing-3"><div><p>You can upgrade in the middle of a plan. A downgrade cannot be done until the current period ends. An extra login is ₹250 a month, and 100 extra AI uploads cost ₹100, both before GST.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-pricing-4" id="fq-q-pricing-4"><span>Can I cancel?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-pricing-4" role="region" aria-labelledby="fq-q-pricing-4"><div><p>Yes. Cancel before the next billing date and you keep the plan until the period you have already paid for ends. Yearly plans include a one-month free-look from the day you subscribe. After that, paid fees are generally not refunded. See the <a href="legal/refund-cancellation-policy.html">refund policy</a>.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-pricing-5" id="fq-q-pricing-5"><span>Can I upgrade or downgrade during a plan?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-pricing-5" role="region" aria-labelledby="fq-q-pricing-5"><div><p>You can upgrade in the middle of your current plan. A downgrade cannot be done in the middle. It starts from the next billing period.</p></div></div></div></div><div class="fq-panel" role="tabpanel" id="fq-p-messages" aria-labelledby="fq-t-messages" hidden><div class="fq-item is-open"><h3><button type="button" class="fq-q" aria-expanded="true" aria-controls="fq-a-messages-0" id="fq-q-messages-0"><span>Which plans include WhatsApp?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-messages-0" role="region" aria-labelledby="fq-q-messages-0"><div><p>Grow Plus and Grow Pro. We set up the WhatsApp Business number, and your team shares one inbox. Customer replies come into that inbox.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-messages-1" id="fq-q-messages-1"><span>Who pays for WhatsApp messages?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-messages-1" role="region" aria-labelledby="fq-q-messages-1"><div><p>You do, at Meta’s rates. Setting up the number and help managing it are included in the plan.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-messages-2" id="fq-q-messages-2"><span>How many SMS and emails are included?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-messages-2" role="region" aria-labelledby="fq-q-messages-2"><div><p>Email reminders are unlimited on every plan. SMS is 4,800 a year on Grow Plus and 12,000 on Grow Pro. Grow Lite sends reminders by email.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-messages-3" id="fq-q-messages-3"><span>Can I send messages later, not only now?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-messages-3" role="region" aria-labelledby="fq-q-messages-3"><div><p>Yes. Send a campaign now, schedule it, or repeat it every day, week or month, and see what was sent, delivered or failed. That covers renewal reminders, quotes, policy copies and greetings.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-messages-4" id="fq-q-messages-4"><span>What can I send?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-messages-4" role="region" aria-labelledby="fq-q-messages-4"><div><p>Renewal reminders, quotes, policy copies, claims updates, and greetings for birthdays, anniversaries and festivals.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-messages-5" id="fq-q-messages-5"><span>Can the whole team reply from one number?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-messages-5" role="region" aria-labelledby="fq-q-messages-5"><div><p>Yes, on Grow Plus and Grow Pro. The people you allow can see and reply from the same WhatsApp inbox.</p></div></div></div></div><div class="fq-panel" role="tabpanel" id="fq-p-help" aria-labelledby="fq-t-help" hidden><div class="fq-item is-open"><h3><button type="button" class="fq-q" aria-expanded="true" aria-controls="fq-a-help-0" id="fq-q-help-0"><span>Can someone help me move my book across?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-help-0" role="region" aria-labelledby="fq-q-help-0"><div><p>Yes. On Grow Plus and Grow Pro we help you import, connect WhatsApp and send the first renewal campaign.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-help-1" id="fq-q-help-1"><span>How do I get help?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-help-1" role="region" aria-labelledby="fq-q-help-1"><div><p>Ask Support AI inside GrowEzy, raise a ticket from the chat, call or WhatsApp +91 87790 04488, or email support@growezy.in.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-help-2" id="fq-q-help-2"><span>Can I book a demo?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-help-2" role="region" aria-labelledby="fq-q-help-2"><div><p>Yes. Call us or email support@growezy.in and we will walk you through GrowEzy.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-help-3" id="fq-q-help-3"><span>How do I start?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-help-3" role="region" aria-labelledby="fq-q-help-3"><div><p>Click Start free trial and create your workspace at app.growezy.in. No card is needed to begin.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-help-4" id="fq-q-help-4"><span>What if I get stuck?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-help-4" role="region" aria-labelledby="fq-q-help-4"><div><p>Support AI inside GrowEzy walks you through the task. If you still want a person, call or WhatsApp +91 87790 04488, or email support@growezy.in.</p></div></div></div><div class="fq-item"><h3><button type="button" class="fq-q" aria-expanded="false" aria-controls="fq-a-help-5" id="fq-q-help-5"><span>What are your support hours?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button></h3><div class="fq-a" id="fq-a-help-5" role="region" aria-labelledby="fq-q-help-5"><div><p>The team answers calls, WhatsApp and email on business days. Support AI inside GrowEzy answers any time.</p></div></div></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact" aria-labelledby="contact-h">
+    <div class="wrap">
+      <div class="grid">
+        <div class="span-5 stack-5">
+          <div class="stack-4" data-reveal><h2 id="contact-h">Contact us</h2>
+          <p class="muted">Want a demo or have a question? Pick a time, or send us a message. We reply on business days.</p>
+            <a class="btn btn--secondary" href="#book-demo" data-demo-open>Book a demo</a></div>
+          <div class="ccards">
+            <a class="ccard" href="https://wa.me/918779004488" target="_blank" rel="noopener"><span class="ccard__ic ccard__ic--wa"><img src="assets/icons/whatsapp.svg" alt=""></span><span><b>WhatsApp us</b><small>+91 87790 04488 · chat with the team</small></span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-send"/></svg></a>
+            <a class="ccard" href="mailto:support@growezy.in"><span class="ccard__ic"><img src="assets/icons/gmail.svg" alt=""></span><span><b>Email us</b><small>support@growezy.in</small></span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-send"/></svg></a>
+            <a class="ccard" href="https://www.google.com/maps/search/?api=1&query=Andheri+East+Mumbai" target="_blank" rel="noopener"><span class="ccard__ic"><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-home"/></svg></span><span><b>Office address</b><small>Andheri East, Mumbai</small></span><svg class="fi" viewBox="0 0 24 24" aria-hidden="true"><use href="#fi-send"/></svg></a>
+          </div>
+        </div>
+        <form class="cform span-6 start-7" id="contact-form" novalidate>
+          <div class="cform__h"><span class="cform__hic"><svg class="cf__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></span><div><h3>Send us a message</h3><p>Tell us a little about your agency. We reply on business days, by email or WhatsApp.</p></div></div>
+          <div class="cform__g">
+            <div class="cf"><label for="cf-name">Full name</label><div class="cf__in"><svg class="cf__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><input id="cf-name" name="name" autocomplete="name" placeholder="e.g. Rahul Sharma" required maxlength="120" aria-describedby="cf-name-e"></div><p class="cf__err" id="cf-name-e">Please enter your name.</p></div>
+            <div class="cf"><label for="cf-email">Work email</label><div class="cf__in"><svg class="cf__ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><input id="cf-email" name="email" type="email" autocomplete="email" placeholder="you@youragency.in" required maxlength="200" aria-describedby="cf-email-e"></div><p class="cf__err" id="cf-email-e">Enter an email address with an @.</p></div>
+            <div class="cf"><label for="cf-mobile">Mobile number</label><div class="cf__in"><svg class="cf__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><input id="cf-mobile" name="mobile" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile number" required pattern="[0-9+\- ]{10,15}" aria-describedby="cf-mobile-e"></div><p class="cf__err" id="cf-mobile-e">Enter a 10-digit mobile number.</p></div>
+            <div class="cf"><label for="cf-city">City</label><div class="cf__in"><svg class="cf__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg><input id="cf-city" name="city" autocomplete="address-level2" placeholder="e.g. Mumbai" required maxlength="80" aria-describedby="cf-city-e"></div><p class="cf__err" id="cf-city-e">Please enter your city.</p></div>
+            <div class="cf"><label for="cf-company">Company or agency</label><div class="cf__in"><svg class="cf__ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg><input id="cf-company" name="company" autocomplete="organization" placeholder="Your agency or firm name" required maxlength="120" aria-describedby="cf-company-e"></div><p class="cf__err" id="cf-company-e">Please enter your agency name.</p></div>
+            <div class="cf"><label for="cf-team">Team size</label><div class="cf__in"><svg class="cf__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg><select id="cf-team" name="team" required aria-describedby="cf-team-e"><option value="" disabled selected>Select team size</option><option>1-10</option><option>11-25</option><option>26-50</option><option>51-100</option><option>100+</option></select></div><p class="cf__err" id="cf-team-e">Choose your team size.</p></div>
+            <div class="cf cf--w"><label for="cf-interest">What can we help with?</label><div class="cf__in"><svg class="cf__ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3M12 17h.01"/></svg><select id="cf-interest" name="interest" required aria-describedby="cf-interest-e"><option value="" disabled selected>Choose a topic</option><option>Book a demo</option><option>Start free trial</option><option>Pricing &amp; plans</option><option>Insurance CRM features</option><option>Messaging (WhatsApp, SMS, Email)</option><option>AI assistant &amp; policy extraction</option><option>Onboarding help</option><option>Account or billing</option><option>Technical support</option><option>Other</option></select></div><p class="cf__err" id="cf-interest-e">Choose a topic.</p></div>
+            <div class="cf cf--w"><label for="cf-message">Message</label><div class="cf__in"><svg class="cf__ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><textarea id="cf-message" name="message" rows="4" required minlength="10" maxlength="8000" placeholder="e.g. We manage about 600 motor and health customers across 3 insurers and want to automate renewal reminders." aria-describedby="cf-message-e"></textarea></div><p class="cf__err" id="cf-message-e">Write at least 10 characters.</p></div>
+            <input class="cform__hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+          </div>
+          <button class="cform__btn" type="submit">Send message<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <p class="cform__st" role="status" aria-live="polite"><svg class="cf__ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg><span>We use your details to handle this enquiry. Please don’t include policyholder data or sensitive documents. See our <a href="legal/privacy-policy.html">Privacy Policy</a>.</span></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="footer" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--photo">
+      <div class="section-head--split">
+        <div><h2 id="close-h">Every missed renewal is commission lost. <span class="close__line">Stop losing it today.</span></h2><p class="t-lead">Start on Grow Lite free for 30 days, with 100 AI uploads, and send your first renewal reminders today.</p></div>
+        <a class="btn btn--primary" href="https://app.growezy.in/signup?plan=grow-lite">Start my free trial<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+      <div class="close__media" style="--pos: 50% 42%"><img src="images/close-family.jpg" alt="An insurance advisor going through a policy folder with a couple at their dining table" loading="lazy" width="1536" height="1024"></div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top" aria-label="GrowEzy home"><img src="images/growezy-logo.png" alt="GrowEzy" width="480" height="87" loading="lazy"></a>
+          <p class="footer__lede">The AI-powered growth platform for insurance professionals in India.</p>
+          <img class="footer__meta" src="images/meta-tech-provider.png" alt="Meta Tech Provider" width="266" height="148" loading="lazy">
+        </div>
+        <div class="span-2 footer__col"><h3>Product</h3><ul><li><a href="#platform">All features</a></li><li><a href="#ai">AI policy upload</a></li><li><a href="#renewals">Renewals</a></li><li><a href="#whatsapp">WhatsApp</a></li><li><a href="#campaigns">Reminders and wishes</a></li><li><a href="#pipeline">Leads, quotes and claims</a></li><li><a href="#numbers">Reports and commission</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Company</h3><ul><li><a href="#pricing">Pricing</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact us</a></li><li><a href="https://app.growezy.in/login">Sign in</a></li><li><a href="https://www.linkedin.com/company/groezy/home/">LinkedIn</a></li></ul></div>
+        <div class="span-2 footer__col"><h3>Contact</h3><ul><li><a href="mailto:support@growezy.in">support@growezy.in</a></li><li>Andheri East, Mumbai</li></ul></div>
+        <div class="span-2 footer__col"><h3>Legal</h3><ul><li><a href="legal/privacy-policy.html">Privacy policy</a></li><li><a href="legal/terms-and-conditions.html">Terms and conditions</a></li><li><a href="legal/refund-cancellation-policy.html">Refund policy</a></li><li><a href="legal/acceptable-use-policy.html">Acceptable use</a></li><li><a href="legal/cookie-policy.html">Cookie policy</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 GrowEzy. All rights reserved.</span>
+        <span>Built for the advisors who keep India insured.</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<script type="module" src="assets/diagrams/mount.js"></script>
+<script src="js/site.js?v=12" defer></script>
+<script src="js/app-mock.js?v=12" defer></script>
+<script src="js/premium.js?v=13" defer></script>
+<script src="js/sections.js?v=12" defer></script>
+<script src="js/chatbot.js?v=3" defer></script>
+<script src="js/demo-book.js?v=8" defer></script>
+</body>
+</html>

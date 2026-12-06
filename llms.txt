@@ -1,0 +1,66 @@
+# GrowEzy
+
+> GrowEzy is an AI-powered business growth platform and insurance CRM for insurance agents and brokers in India. It keeps customers, policies, renewals, leads, quotes, claims and commissions in one place, with built-in WhatsApp, SMS and email messaging and an AI assistant.
+
+## Key facts
+
+- Website: https://www.growezy.in/
+- Category: Insurance CRM / insurance agency management software (web-based, cloud)
+- Market: India
+- Free trial: 15 days of Grow Plus, up to 100 policy uploads, no card details needed
+- Languages: English and Hindi
+- Pricing (per month, excluding GST): Grow Lite ₹899, Grow Plus ₹1,899, Grow Pro ₹2,499
+- Pricing (per year, excluding GST): Grow Lite ₹8,500, Grow Plus ₹17,500, Grow Pro ₹22,500
+- Add-ons: an extra login is ₹250 a month; 100 extra AI uploads cost ₹100
+- Sign up: https://app.growezy.in
+- Support: +91 87790 04488, support@growezy.in
+
+## Who GrowEzy is for
+
+- Individual insurance agents who want to organise their customer book and renewals
+- Agents working with multiple agency codes or brokers, with small back-office teams
+- Small and mid-sized insurance brokers and intermediaries managing sales, renewals and commissions across a team
+
+## What GrowEzy does
+
+- **Customers and policies:** one customer book with policy details, documents and renewal dates, shared by the whole team
+- **AI policy extraction:** upload several policy PDFs at once; AI fills customer and policy fields for review
+- **Renewals:** reconcile renewal notices against the book, see what is due, and follow up before policies lapse
+- **Leads, quotes and claims:** capture enquiries, send quotes, track the pipeline and claims
+- **Messaging:** send renewal reminders, quotes, policy documents, greetings and campaigns over WhatsApp, SMS and email. Messaging usage is billed at actual cost with no markup
+- **Commissions:** real-time commission calculation and reports by agent, product or period
+- **Analytics and reports:** dashboards for renewals, messaging and team performance; every report exports to Excel
+- **Team:** multiple logins with role-based access
+- **Tasks and reminders:** follow-ups and callbacks assigned across the team
+- **AI assistant:** answers common team questions and hands over to a person when needed
+
+## Plans
+
+- **Grow Lite** — ₹899 a month (₹8,500 a year): one login; email reminders.
+- **Grow Plus** — ₹1,899 a month (₹17,500 a year): up to 4 logins, WhatsApp with a shared team inbox, SMS, commission tracking, guided setup.
+- **Grow Pro** — ₹2,499 a month (₹22,500 a year): up to 8 logins and higher messaging limits.
+- Free trial: 15 days of Grow Plus. Prices exclude GST.
+
+## How GrowEzy differs from spreadsheets or a generic CRM
+
+Spreadsheets and generic CRMs are not built around policies and renewals. GrowEzy stores policy details and renewal dates against each customer, reads policy documents with AI, sends renewal reminders on WhatsApp, SMS and email, and tracks commissions, all in one workspace built for insurance work in India.
+
+## Key pages
+
+- [Home](https://www.growezy.in/): product overview
+- [Features](https://www.growezy.in/#features): full feature list
+- [Pricing](https://www.growezy.in/#pricing): plans and 15-day free trial
+- [FAQ](https://www.growezy.in/#faq): common questions about features, trial, billing and support
+- [Contact](https://www.growezy.in/#contact): request a demo or talk to the team
+
+## Policies
+
+- [Privacy Policy](https://www.growezy.in/legal/privacy-policy)
+- [Terms and Conditions](https://www.growezy.in/legal/terms-and-conditions)
+- [Refund and Cancellation Policy](https://www.growezy.in/legal/refund-cancellation-policy)
+- [Acceptable Use Policy](https://www.growezy.in/legal/acceptable-use-policy)
+- [Cookie Policy](https://www.growezy.in/legal/cookie-policy)
+
+## Company
+
+GrowEzy, 504-505, Ratan Galaxie, J.N. Road, Mulund (West), Mumbai 400080, Maharashtra, India. LinkedIn: https://www.linkedin.com/company/groezy/
