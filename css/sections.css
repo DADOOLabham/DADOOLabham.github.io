@@ -296,7 +296,7 @@ main > section.section + section.section:not(.ground-inverse):not(.ground-surfac
 
 /* AI document reading */
 .ai-vis { position: relative; overflow: visible; min-height: 520px; border-radius: 20px; }
-.ai-vis > .frame__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 20px; }
+.ai-vis > .frame__img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 58%; border-radius: 20px; }
 .ai-vis__proc { position: absolute; left: -40px; top: 40px; width: 360px; z-index: 2; animation: gx-bob 7s ease-in-out infinite; }
 .ai-vis__rev { position: absolute; right: -24px; bottom: -28px; width: 270px; z-index: 2; animation: gx-bob 7s ease-in-out -3s infinite; }
 .gx-review__h b { display: block; font-size: 13px; color: var(--gx-navy); }
